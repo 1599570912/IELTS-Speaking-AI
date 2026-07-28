@@ -1,0 +1,71 @@
+{
+  "version": "language-corpus-v1",
+  "generated_at": "2026-07-15T03:05:34+00:00",
+  "sources": [
+    {
+      "id": "cefrj_1_6",
+      "title": "CEFR-J Wordlist Version 1.6",
+      "version": "1.6",
+      "homepage_url": "https://www.cefr-j.org/download.html",
+      "artifact_url": "https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip",
+      "license": "Copyright Tono Laboratory at TUFS; research and commercial use permitted with acknowledgement",
+      "attribution": "The CEFR-J Wordlist Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies.",
+      "source_page_sha256": null,
+      "artifact_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+      "artifact_size_bytes": 1089155
+    },
+    {
+      "id": "ngsl_1_2",
+      "title": "New General Service List 1.2 with basic statistics",
+      "version": "1.2",
+      "homepage_url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "artifact_url": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv",
+      "license": "CC BY-SA 4.0",
+      "attribution": "New General Service List by Browne, Culligan, and Phillips.",
+      "source_page_sha256": null,
+      "artifact_sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+      "artifact_size_bytes": 62566
+    },
+    {
+      "id": "jmdict",
+      "title": "JMdict Japanese-Multilingual Dictionary",
+      "version": "current release at retrieval time",
+      "homepage_url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+      "artifact_url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Electronic Dictionary Research and Development Group (EDRDG), JMdict.",
+      "source_page_sha256": null,
+      "artifact_sha256": "5a6356a36532d30613a3469af7098224d010c7d039d0d00e3b063632a2912c31",
+      "artifact_size_bytes": 10497151
+    },
+    {
+      "id": "tatoeba_manythings_jpn_eng",
+      "title": "Tatoeba Japanese-English sentence pairs via ManyThings",
+      "version": "current archive at retrieval time",
+      "homepage_url": "https://www.manythings.org/anki/",
+      "artifact_url": "https://www.manythings.org/anki/jpn-eng.zip",
+      "license": "CC BY 2.0 France",
+      "attribution": "Each candidate retains the sentence-level attribution supplied by Tatoeba and ManyThings.",
+      "source_page_sha256": null,
+      "artifact_sha256": "af9e98121df9ce9c8a258bf81033905cb38f31bbc26432f3354d8ace316f20ee",
+      "artifact_size_bytes": 4810358
+    },
+    {
+      "id": "project_seed_v1",
+      "title": "Curated scenario seed content",
+      "version": "seed-content-v1",
+      "homepage_url": "data/language-learning/seed-content-v1.json",
+      "artifact_url": "data/language-learning/seed-content-v1.json",
+      "license": "Project-owned content; repository licence applies",
+      "attribution": "IELTS-Speaking-AI scenario language learning seed.",
+      "source_page_sha256": null,
+      "artifact_sha256": "44f29b983ed580024881518b09178c169bafb1a64f52609a34f56ce260558f50",
+      "artifact_size_bytes": 129618
+    }
+  ],
+  "licensing_notes": [
+    "Keep source attribution when redistributing generated assets.",
+    "NGSL and JMdict are ShareAlike sources; review combined-work obligations before production distribution.",
+    "Tatoeba examples keep sentence IDs and contributor attribution in each expression candidate."
+  ]
+}

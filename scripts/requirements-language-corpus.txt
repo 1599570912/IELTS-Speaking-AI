@@ -1,0 +1,4 @@
+scrapling[all]>=0.4.8,<0.5
+openpyxl>=3.1,<4
+sudachipy>=0.6.10,<0.7
+sudachidict_core>=20250129

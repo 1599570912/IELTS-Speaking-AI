@@ -1,0 +1,172 @@
+{
+  "version": "content-promotion-report-v1",
+  "reviewed_batch": "en-a1-existing-scenarios-v1",
+  "validated_at": "2026-07-15T03:09:52.304Z",
+  "write_applied": true,
+  "approved_vocabulary": 53,
+  "approved_expressions": 8,
+  "approved_re_encounter_links": 8,
+  "scenario_coverage": {
+    "en_daily_coffee_shop": {
+      "vocabulary": 15,
+      "expressions": 8,
+      "vocabulary_ids": [
+        "en_vocab_card",
+        "en_vocab_coffee",
+        "en_vocab_cup",
+        "en_vocab_drink",
+        "en_vocab_hot",
+        "en_vocab_ice",
+        "en_vocab_large",
+        "en_vocab_latte",
+        "en_vocab_milk",
+        "en_vocab_oat_milk",
+        "en_vocab_price",
+        "en_vocab_small",
+        "en_vocab_sugar",
+        "en_vocab_tea",
+        "en_vocab_water"
+      ],
+      "expression_ids": [
+        "en_can_i_pay_by_card",
+        "en_could_i_have",
+        "en_do_you_have",
+        "en_for_here_or_to_go",
+        "en_how_much_is_item",
+        "en_id_like_item",
+        "en_to_go",
+        "en_without_noun"
+      ]
+    },
+    "en_travel_hotel_checkin": {
+      "vocabulary": 16,
+      "expressions": 9,
+      "vocabulary_ids": [
+        "en_vocab_bag",
+        "en_vocab_bed",
+        "en_vocab_breakfast",
+        "en_vocab_card",
+        "en_vocab_door",
+        "en_vocab_floor",
+        "en_vocab_help",
+        "en_vocab_hotel",
+        "en_vocab_key",
+        "en_vocab_name",
+        "en_vocab_night",
+        "en_vocab_number",
+        "en_vocab_passport",
+        "en_vocab_reservation",
+        "en_vocab_room",
+        "en_vocab_toilet"
+      ],
+      "expression_ids": [
+        "en_can_i_pay_by_card",
+        "en_could_i_have",
+        "en_excuse_me_attention",
+        "en_here_is",
+        "en_i_have_a_reservation",
+        "en_id_like_item",
+        "en_is_there_place",
+        "en_turn_direction",
+        "en_what_time_is_event"
+      ]
+    },
+    "en_travel_station_directions": {
+      "vocabulary": 16,
+      "expressions": 9,
+      "vocabulary_ids": [
+        "en_vocab_card",
+        "en_vocab_door",
+        "en_vocab_help",
+        "en_vocab_line",
+        "en_vocab_map",
+        "en_vocab_minute",
+        "en_vocab_number",
+        "en_vocab_platform",
+        "en_vocab_price",
+        "en_vocab_right",
+        "en_vocab_station",
+        "en_vocab_straight",
+        "en_vocab_ticket",
+        "en_vocab_time",
+        "en_vocab_toilet",
+        "en_vocab_train"
+      ],
+      "expression_ids": [
+        "en_can_i_pay_by_card",
+        "en_could_i_have",
+        "en_excuse_me_attention",
+        "en_how_much_is_item",
+        "en_id_like_item",
+        "en_is_there_place",
+        "en_turn_direction",
+        "en_what_time_is_event",
+        "en_where_is"
+      ]
+    },
+    "en_daily_pharmacy_medicine": {
+      "vocabulary": 15,
+      "expressions": 9,
+      "vocabulary_ids": [
+        "en_vocab_body",
+        "en_vocab_card",
+        "en_vocab_cold",
+        "en_vocab_cream",
+        "en_vocab_day",
+        "en_vocab_doctor",
+        "en_vocab_evening",
+        "en_vocab_fever",
+        "en_vocab_headache",
+        "en_vocab_help",
+        "en_vocab_medicine",
+        "en_vocab_morning",
+        "en_vocab_price",
+        "en_vocab_sick",
+        "en_vocab_water"
+      ],
+      "expression_ids": [
+        "en_can_i_pay_by_card",
+        "en_could_i_have",
+        "en_do_you_have",
+        "en_excuse_me_attention",
+        "en_how_much_is_item",
+        "en_i_need",
+        "en_id_like_item",
+        "en_is_there_place",
+        "en_without_noun"
+      ]
+    },
+    "en_daily_restaurant_bill": {
+      "vocabulary": 15,
+      "expressions": 9,
+      "vocabulary_ids": [
+        "en_vocab_bill",
+        "en_vocab_card",
+        "en_vocab_chicken",
+        "en_vocab_drink",
+        "en_vocab_food",
+        "en_vocab_knife",
+        "en_vocab_order",
+        "en_vocab_price",
+        "en_vocab_restaurant",
+        "en_vocab_rice",
+        "en_vocab_soup",
+        "en_vocab_table",
+        "en_vocab_toilet",
+        "en_vocab_waiter",
+        "en_vocab_water"
+      ],
+      "expression_ids": [
+        "en_can_i_pay_by_card",
+        "en_could_i_get_the_bill",
+        "en_could_i_have",
+        "en_excuse_me_attention",
+        "en_for_here_or_to_go",
+        "en_how_much_is_item",
+        "en_id_like_item",
+        "en_is_there_place",
+        "en_that_is_all"
+      ]
+    }
+  }
+}

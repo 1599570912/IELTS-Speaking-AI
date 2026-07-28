@@ -1,0 +1,4787 @@
+{
+  "version": "seed-content-v1",
+  "created_for": "scenario_language_learning_mvp",
+  "languages": [
+    {
+      "id": "en",
+      "name": "English",
+      "native_name": "English",
+      "level_system": "CEFR",
+      "supported_skills": [
+        "listening",
+        "speaking",
+        "reading",
+        "writing"
+      ],
+      "language_specific_dimensions": [
+        "stress_and_rhythm",
+        "natural_chunks",
+        "sentence_expansion"
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "native_name": "日本語",
+      "level_system": "JLPT",
+      "supported_skills": [
+        "listening",
+        "speaking",
+        "reading",
+        "writing"
+      ],
+      "language_specific_dimensions": [
+        "kana",
+        "kanji",
+        "particles",
+        "verb_forms",
+        "politeness_control"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "en_daily_life",
+      "language": "en",
+      "title": "Daily Life",
+      "description": "Useful everyday interactions.",
+      "target_levels": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "en_travel",
+      "language": "en",
+      "title": "Travel",
+      "description": "Practical travel situations.",
+      "target_levels": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "ja_travel",
+      "language": "ja",
+      "title": "旅行",
+      "description": "日本旅行中常见的交际场景。",
+      "target_levels": [
+        "N5",
+        "N4"
+      ]
+    },
+    {
+      "id": "ja_daily_life",
+      "language": "ja",
+      "title": "日常生活",
+      "description": "日常生活中的基础表达。",
+      "target_levels": [
+        "N5",
+        "N4"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "en_daily_coffee_shop",
+      "language": "en",
+      "domain_id": "en_daily_life",
+      "title": "Ordering at a coffee shop",
+      "setting": "A small coffee shop in the morning",
+      "learner_role": "customer",
+      "counterpart_role": "barista",
+      "target_levels": [
+        "A1",
+        "A2"
+      ],
+      "communication_goals": [
+        "order_item",
+        "change_option",
+        "make_polite_request"
+      ],
+      "scenario_tags": [
+        "food_drink",
+        "service",
+        "request"
+      ]
+    },
+    {
+      "id": "en_travel_hotel_checkin",
+      "language": "en",
+      "domain_id": "en_travel",
+      "title": "Checking in at a hotel",
+      "setting": "A hotel front desk in the afternoon",
+      "learner_role": "guest",
+      "counterpart_role": "receptionist",
+      "target_levels": [
+        "A1",
+        "A2"
+      ],
+      "communication_goals": [
+        "give_name",
+        "confirm_booking",
+        "ask_for_document"
+      ],
+      "scenario_tags": [
+        "travel",
+        "hotel",
+        "check_in"
+      ]
+    },
+    {
+      "id": "ja_travel_convenience_store",
+      "language": "ja",
+      "domain_id": "ja_travel",
+      "title": "Buying food at a convenience store",
+      "setting": "A convenience store in Japan",
+      "learner_role": "customer",
+      "counterpart_role": "clerk",
+      "target_levels": [
+        "N5",
+        "N4"
+      ],
+      "communication_goals": [
+        "buy_item",
+        "make_request",
+        "decline_politely"
+      ],
+      "scenario_tags": [
+        "travel",
+        "shopping",
+        "request"
+      ]
+    },
+    {
+      "id": "ja_daily_restaurant_ordering",
+      "language": "ja",
+      "domain_id": "ja_daily_life",
+      "title": "Ordering at a restaurant",
+      "setting": "A casual restaurant in Japan",
+      "learner_role": "customer",
+      "counterpart_role": "server",
+      "target_levels": [
+        "N5",
+        "N4"
+      ],
+      "communication_goals": [
+        "ask_for_menu",
+        "order_item",
+        "ask_permission"
+      ],
+      "scenario_tags": [
+        "food",
+        "restaurant",
+        "polite_daily"
+      ]
+    },
+    {
+      "id": "en_travel_station_directions",
+      "language": "en",
+      "domain_id": "en_travel",
+      "title": "Asking for directions at a train station",
+      "setting": "A busy train station before departure",
+      "learner_role": "traveler",
+      "counterpart_role": "station staff",
+      "target_levels": [
+        "A1",
+        "A2"
+      ],
+      "communication_goals": [
+        "ask_location",
+        "ask_route",
+        "confirm_platform"
+      ],
+      "scenario_tags": [
+        "travel",
+        "station",
+        "directions"
+      ]
+    },
+    {
+      "id": "en_daily_pharmacy_medicine",
+      "language": "en",
+      "domain_id": "en_daily_life",
+      "title": "Buying medicine at a pharmacy",
+      "setting": "A neighborhood pharmacy",
+      "learner_role": "customer",
+      "counterpart_role": "pharmacist",
+      "target_levels": [
+        "A1",
+        "A2"
+      ],
+      "communication_goals": [
+        "state_need",
+        "ask_availability",
+        "change_option"
+      ],
+      "scenario_tags": [
+        "health",
+        "shopping",
+        "request"
+      ]
+    },
+    {
+      "id": "en_daily_restaurant_bill",
+      "language": "en",
+      "domain_id": "en_daily_life",
+      "title": "Ordering food and asking for the bill",
+      "setting": "A casual restaurant after work",
+      "learner_role": "customer",
+      "counterpart_role": "server",
+      "target_levels": [
+        "A1",
+        "A2"
+      ],
+      "communication_goals": [
+        "order_item",
+        "finish_order",
+        "ask_for_bill"
+      ],
+      "scenario_tags": [
+        "food",
+        "restaurant",
+        "service"
+      ]
+    },
+    {
+      "id": "ja_travel_train_station",
+      "language": "ja",
+      "domain_id": "ja_travel",
+      "title": "Asking for the train platform",
+      "setting": "A station ticket gate in Japan",
+      "learner_role": "traveler",
+      "counterpart_role": "station staff",
+      "target_levels": [
+        "N5",
+        "N4"
+      ],
+      "communication_goals": [
+        "ask_location",
+        "state_destination",
+        "thank_staff"
+      ],
+      "scenario_tags": [
+        "travel",
+        "station",
+        "directions"
+      ]
+    },
+    {
+      "id": "ja_travel_hotel_checkin",
+      "language": "ja",
+      "domain_id": "ja_travel",
+      "title": "Checking in at a hotel",
+      "setting": "A hotel front desk in Japan",
+      "learner_role": "guest",
+      "counterpart_role": "receptionist",
+      "target_levels": [
+        "N5",
+        "N4"
+      ],
+      "communication_goals": [
+        "state_booking",
+        "give_name",
+        "show_document"
+      ],
+      "scenario_tags": [
+        "travel",
+        "hotel",
+        "check_in"
+      ]
+    },
+    {
+      "id": "ja_daily_cafe_order",
+      "language": "ja",
+      "domain_id": "ja_daily_life",
+      "title": "Ordering coffee at a cafe",
+      "setting": "A small cafe in the afternoon",
+      "learner_role": "customer",
+      "counterpart_role": "barista",
+      "target_levels": [
+        "N5",
+        "N4"
+      ],
+      "communication_goals": [
+        "order_item",
+        "decline_option",
+        "choose_takeout"
+      ],
+      "scenario_tags": [
+        "daily",
+        "cafe",
+        "service"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "en_coffee_order_iced_latte",
+      "scenario_id": "en_daily_coffee_shop",
+      "title": "Order an iced latte without sugar",
+      "goal": "Ask for a drink and change one option politely.",
+      "success_criteria": [
+        "uses a polite request pattern",
+        "names the drink",
+        "adds one option change"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 8,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "en_could_i_have",
+        "en_without_noun"
+      ]
+    },
+    {
+      "id": "en_hotel_checkin_booking",
+      "scenario_id": "en_travel_hotel_checkin",
+      "title": "Check in with a reservation",
+      "goal": "Give your name, confirm your booking, and respond to a document request.",
+      "success_criteria": [
+        "gives name clearly",
+        "uses reservation language",
+        "understands passport request"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "interaction",
+      "reuse_targets": [
+        "en_i_have_a_reservation",
+        "en_here_is"
+      ]
+    },
+    {
+      "id": "ja_convenience_heat_bento",
+      "scenario_id": "ja_travel_convenience_store",
+      "title": "Buy a bento and ask the clerk to heat it",
+      "goal": "Buy a bento, ask for heating, and decline a bag.",
+      "success_criteria": [
+        "uses をください",
+        "uses てください",
+        "declines a bag politely"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "ja_kore_o_kudasai",
+        "ja_te_kudasai",
+        "ja_wa_irimasen"
+      ]
+    },
+    {
+      "id": "ja_restaurant_order_ramen",
+      "scenario_id": "ja_daily_restaurant_ordering",
+      "title": "Order ramen and ask for water",
+      "goal": "Ask for a menu, order ramen, and ask for water.",
+      "success_criteria": [
+        "asks for menu",
+        "orders one item",
+        "uses polite request"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "ja_menu_o_kudasai",
+        "ja_item_o_onegaishimasu",
+        "ja_te_mo_ii_desu_ka"
+      ]
+    },
+    {
+      "id": "en_station_ask_platform",
+      "scenario_id": "en_travel_station_directions",
+      "title": "Ask where the platform is",
+      "goal": "Ask where to go and confirm the platform for your train.",
+      "success_criteria": [
+        "asks for a place",
+        "asks for a route",
+        "confirms one platform"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "interaction",
+      "reuse_targets": [
+        "en_where_is",
+        "en_how_do_i_get_to"
+      ]
+    },
+    {
+      "id": "en_pharmacy_buy_cold_medicine",
+      "scenario_id": "en_daily_pharmacy_medicine",
+      "title": "Buy medicine for a cold",
+      "goal": "Say what you need, ask if it is available, and avoid one ingredient.",
+      "success_criteria": [
+        "states a need",
+        "asks availability",
+        "uses without for an option"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "en_i_need",
+        "en_do_you_have",
+        "en_without_noun"
+      ]
+    },
+    {
+      "id": "en_restaurant_order_and_bill",
+      "scenario_id": "en_daily_restaurant_bill",
+      "title": "Order dinner and ask for the bill",
+      "goal": "Order one item, close the order, and ask for the bill.",
+      "success_criteria": [
+        "uses a polite request",
+        "signals the order is finished",
+        "asks for the bill"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "en_could_i_have",
+        "en_that_is_all",
+        "en_could_i_get_the_bill"
+      ]
+    },
+    {
+      "id": "ja_station_ask_platform",
+      "scenario_id": "ja_travel_train_station",
+      "title": "Ask where the train platform is",
+      "goal": "Ask where a platform is and say your destination.",
+      "success_criteria": [
+        "asks location with どこ",
+        "states destination with まで",
+        "uses polite ending"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "interaction",
+      "reuse_targets": [
+        "ja_doko_desu_ka",
+        "ja_made_ikimasu"
+      ]
+    },
+    {
+      "id": "ja_hotel_checkin_booking",
+      "scenario_id": "ja_travel_hotel_checkin",
+      "title": "Check in with a reservation",
+      "goal": "Say you have a reservation, give your name, and show your passport.",
+      "success_criteria": [
+        "states reservation",
+        "gives name with は",
+        "shows document naturally"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "interaction",
+      "reuse_targets": [
+        "ja_yoyaku_shite_imasu",
+        "ja_namae_wa",
+        "ja_kore_desu"
+      ]
+    },
+    {
+      "id": "ja_cafe_order_takeout",
+      "scenario_id": "ja_daily_cafe_order",
+      "title": "Order coffee to go",
+      "goal": "Order coffee, decline milk, and say it is for takeout.",
+      "success_criteria": [
+        "orders item with お願いします",
+        "declines an option",
+        "uses takeout phrase"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "ja_item_o_onegaishimasu",
+        "ja_wa_irimasen",
+        "ja_mochikaeri_de_onegaishimasu"
+      ]
+    },
+    {
+      "id": "en_coffee_order_oat_milk_to_go",
+      "scenario_id": "en_daily_coffee_shop",
+      "title": "Order coffee with oat milk to go",
+      "goal": "Ask if oat milk is available, order a coffee, and make it to go.",
+      "success_criteria": [
+        "asks availability",
+        "uses a polite request",
+        "adds a takeaway option"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "en_do_you_have",
+        "en_could_i_have",
+        "en_to_go",
+        "en_without_noun"
+      ]
+    },
+    {
+      "id": "en_station_buy_one_way_ticket",
+      "scenario_id": "en_travel_station_directions",
+      "title": "Buy a one-way ticket and find the platform",
+      "goal": "Ask for a one-way ticket and confirm where the platform is.",
+      "success_criteria": [
+        "requests a ticket politely",
+        "states destination",
+        "asks for the platform"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 10,
+      "focus_skill": "interaction",
+      "reuse_targets": [
+        "en_could_i_have",
+        "en_one_way_ticket",
+        "en_where_is"
+      ]
+    },
+    {
+      "id": "ja_convenience_onigiri_chopsticks",
+      "scenario_id": "ja_travel_convenience_store",
+      "title": "Buy onigiri and ask for chopsticks",
+      "goal": "Buy onigiri, ask for chopsticks, and decline a bag.",
+      "success_criteria": [
+        "uses をください",
+        "asks for chopsticks",
+        "declines a bag politely"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "ja_kore_o_kudasai",
+        "ja_hashi_o_kudasai",
+        "ja_wa_irimasen"
+      ]
+    },
+    {
+      "id": "ja_cafe_order_small_for_here",
+      "scenario_id": "ja_daily_cafe_order",
+      "title": "Order a small coffee for here",
+      "goal": "Order coffee, choose a small size, and say it is for here.",
+      "success_criteria": [
+        "orders item with お願いします",
+        "chooses an option with で",
+        "uses a cafe service phrase"
+      ],
+      "input_mode": "dialogue",
+      "output_mode": "speaking",
+      "estimated_minutes": 9,
+      "focus_skill": "speaking",
+      "reuse_targets": [
+        "ja_item_o_onegaishimasu",
+        "ja_option_de_onegaishimasu"
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "en_coffee_order_dialogue_01",
+      "task_id": "en_coffee_order_iced_latte",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "barista",
+          "text": "Hi, what can I get for you?",
+          "translation": "你好，想点什么？",
+          "expression_refs": [
+            "en_what_can_i_get_for_you"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I have an iced latte?",
+          "translation": "我可以要一杯冰拿铁吗？",
+          "expression_refs": [
+            "en_could_i_have"
+          ],
+          "grammar_refs": [
+            "en_could_i_request"
+          ]
+        },
+        {
+          "speaker": "barista",
+          "text": "Sure. Would you like sugar?",
+          "translation": "当然。需要糖吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "No, without sugar, please.",
+          "translation": "不用，请不要加糖。",
+          "expression_refs": [
+            "en_without_noun"
+          ],
+          "grammar_refs": [
+            "en_without_noun_pattern"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_hotel_checkin_dialogue_01",
+      "task_id": "en_hotel_checkin_booking",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "receptionist",
+          "text": "Good afternoon. How can I help you?",
+          "translation": "下午好。有什么可以帮您？"
+        },
+        {
+          "speaker": "learner",
+          "text": "Hi, I have a reservation.",
+          "translation": "你好，我有预订。",
+          "expression_refs": [
+            "en_i_have_a_reservation"
+          ],
+          "grammar_refs": [
+            "en_have_a_noun"
+          ]
+        },
+        {
+          "speaker": "receptionist",
+          "text": "May I have your name, please?",
+          "translation": "请问您的名字是？",
+          "expression_refs": [
+            "en_may_i_have"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Sure. My name is Lin.",
+          "translation": "当然。我叫 Lin。",
+          "expression_refs": [
+            "en_my_name_is"
+          ]
+        },
+        {
+          "speaker": "receptionist",
+          "text": "Could I have your passport?",
+          "translation": "可以给我您的护照吗？",
+          "expression_refs": [
+            "en_could_i_have"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Here is my passport.",
+          "translation": "这是我的护照。",
+          "expression_refs": [
+            "en_here_is"
+          ],
+          "grammar_refs": [
+            "en_here_is_noun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_convenience_heat_bento_dialogue_01",
+      "task_id": "ja_convenience_heat_bento",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "clerk",
+          "text": "いらっしゃいませ。",
+          "translation": "欢迎光临。"
+        },
+        {
+          "speaker": "learner",
+          "text": "これをください。",
+          "translation": "请给我这个。",
+          "expression_refs": [
+            "ja_kore_o_kudasai"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        },
+        {
+          "speaker": "clerk",
+          "text": "温めますか。",
+          "translation": "需要加热吗？",
+          "expression_refs": [
+            "ja_atatamemasu_ka"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "はい、温めてください。",
+          "translation": "好的，请加热。",
+          "expression_refs": [
+            "ja_te_kudasai"
+          ],
+          "grammar_refs": [
+            "ja_te_form_kudasai"
+          ]
+        },
+        {
+          "speaker": "clerk",
+          "text": "袋はご利用ですか。",
+          "translation": "需要袋子吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "袋はいりません。",
+          "translation": "不需要袋子。",
+          "expression_refs": [
+            "ja_wa_irimasen"
+          ],
+          "grammar_refs": [
+            "ja_topic_wa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_restaurant_order_ramen_dialogue_01",
+      "task_id": "ja_restaurant_order_ramen",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "server",
+          "text": "いらっしゃいませ。",
+          "translation": "欢迎光临。"
+        },
+        {
+          "speaker": "learner",
+          "text": "メニューをください。",
+          "translation": "请给我菜单。",
+          "expression_refs": [
+            "ja_menu_o_kudasai"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        },
+        {
+          "speaker": "server",
+          "text": "はい、どうぞ。",
+          "translation": "好的，请。"
+        },
+        {
+          "speaker": "learner",
+          "text": "ラーメンをお願いします。",
+          "translation": "我要拉面。",
+          "expression_refs": [
+            "ja_item_o_onegaishimasu"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "水をもらってもいいですか。",
+          "translation": "可以给我水吗？",
+          "expression_refs": [
+            "ja_te_mo_ii_desu_ka"
+          ],
+          "grammar_refs": [
+            "ja_te_mo_ii_desu_ka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_station_ask_platform_dialogue_01",
+      "task_id": "en_station_ask_platform",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "staff",
+          "text": "Good morning. Where are you going?",
+          "translation": "早上好。您要去哪里？"
+        },
+        {
+          "speaker": "learner",
+          "text": "Where is platform 4?",
+          "translation": "4 号站台在哪里？",
+          "expression_refs": [
+            "en_where_is"
+          ],
+          "grammar_refs": [
+            "en_where_is_place"
+          ]
+        },
+        {
+          "speaker": "staff",
+          "text": "Platform 4 is downstairs.",
+          "translation": "4 号站台在楼下。"
+        },
+        {
+          "speaker": "learner",
+          "text": "How do I get to platform 4?",
+          "translation": "我怎么去 4 号站台？",
+          "expression_refs": [
+            "en_how_do_i_get_to"
+          ],
+          "grammar_refs": [
+            "en_how_do_i_get_to_place"
+          ]
+        },
+        {
+          "speaker": "staff",
+          "text": "Take the stairs on your left.",
+          "translation": "走左边的楼梯。"
+        }
+      ]
+    },
+    {
+      "id": "en_pharmacy_buy_cold_medicine_dialogue_01",
+      "task_id": "en_pharmacy_buy_cold_medicine",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "pharmacist",
+          "text": "Hello. How can I help you?",
+          "translation": "你好。有什么可以帮您？"
+        },
+        {
+          "speaker": "learner",
+          "text": "I need something for a cold.",
+          "translation": "我需要治感冒的东西。",
+          "expression_refs": [
+            "en_i_need"
+          ],
+          "grammar_refs": [
+            "en_i_need_noun"
+          ]
+        },
+        {
+          "speaker": "pharmacist",
+          "text": "Do you have a fever?",
+          "translation": "您发烧吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "No. Do you have medicine without sugar?",
+          "translation": "没有。你们有不含糖的药吗？",
+          "expression_refs": [
+            "en_do_you_have",
+            "en_without_noun"
+          ],
+          "grammar_refs": [
+            "en_do_you_have_question",
+            "en_without_noun_pattern"
+          ]
+        },
+        {
+          "speaker": "pharmacist",
+          "text": "Yes, this one is without sugar.",
+          "translation": "有，这款不含糖。"
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I have this one?",
+          "translation": "我可以要这个吗？",
+          "expression_refs": [
+            "en_could_i_have"
+          ],
+          "grammar_refs": [
+            "en_could_i_request"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_restaurant_order_and_bill_dialogue_01",
+      "task_id": "en_restaurant_order_and_bill",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "server",
+          "text": "Hi, what can I get for you?",
+          "translation": "你好，想点什么？",
+          "expression_refs": [
+            "en_what_can_i_get_for_you"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I have the chicken soup?",
+          "translation": "我可以要鸡汤吗？",
+          "expression_refs": [
+            "en_could_i_have"
+          ],
+          "grammar_refs": [
+            "en_could_i_request"
+          ]
+        },
+        {
+          "speaker": "server",
+          "text": "Anything else?",
+          "translation": "还需要别的吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "That's all for now.",
+          "translation": "目前就这些。",
+          "expression_refs": [
+            "en_that_is_all"
+          ],
+          "grammar_refs": [
+            "en_that_is_all_phrase"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I get the bill, please?",
+          "translation": "可以给我账单吗？",
+          "expression_refs": [
+            "en_could_i_get_the_bill"
+          ],
+          "grammar_refs": [
+            "en_could_i_get_request"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_station_ask_platform_dialogue_01",
+      "task_id": "ja_station_ask_platform",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "staff",
+          "text": "こんにちは。",
+          "translation": "你好。"
+        },
+        {
+          "speaker": "learner",
+          "text": "3番線はどこですか。",
+          "translation": "3 号站台在哪里？",
+          "expression_refs": [
+            "ja_doko_desu_ka"
+          ],
+          "grammar_refs": [
+            "ja_place_wa_doko"
+          ]
+        },
+        {
+          "speaker": "staff",
+          "text": "あちらです。",
+          "translation": "在那边。"
+        },
+        {
+          "speaker": "learner",
+          "text": "新宿まで行きます。",
+          "translation": "我要去新宿。",
+          "expression_refs": [
+            "ja_made_ikimasu"
+          ],
+          "grammar_refs": [
+            "ja_made_destination"
+          ]
+        },
+        {
+          "speaker": "staff",
+          "text": "3番線です。",
+          "translation": "是 3 号站台。"
+        }
+      ]
+    },
+    {
+      "id": "ja_hotel_checkin_booking_dialogue_01",
+      "task_id": "ja_hotel_checkin_booking",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "receptionist",
+          "text": "いらっしゃいませ。",
+          "translation": "欢迎光临。"
+        },
+        {
+          "speaker": "learner",
+          "text": "予約しています。",
+          "translation": "我有预订。",
+          "expression_refs": [
+            "ja_yoyaku_shite_imasu"
+          ],
+          "grammar_refs": [
+            "ja_te_imasu_state"
+          ]
+        },
+        {
+          "speaker": "receptionist",
+          "text": "お名前は？",
+          "translation": "请问您的名字是？"
+        },
+        {
+          "speaker": "learner",
+          "text": "名前はリンです。",
+          "translation": "名字是 Lin。",
+          "expression_refs": [
+            "ja_namae_wa"
+          ],
+          "grammar_refs": [
+            "ja_topic_wa"
+          ]
+        },
+        {
+          "speaker": "receptionist",
+          "text": "パスポートをお願いします。",
+          "translation": "请出示护照。"
+        },
+        {
+          "speaker": "learner",
+          "text": "これです。",
+          "translation": "是这个。",
+          "expression_refs": [
+            "ja_kore_desu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_cafe_order_takeout_dialogue_01",
+      "task_id": "ja_cafe_order_takeout",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "barista",
+          "text": "ご注文は？",
+          "translation": "您要点什么？"
+        },
+        {
+          "speaker": "learner",
+          "text": "コーヒーをお願いします。",
+          "translation": "我要咖啡。",
+          "expression_refs": [
+            "ja_item_o_onegaishimasu"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        },
+        {
+          "speaker": "barista",
+          "text": "ミルクは入れますか。",
+          "translation": "需要加牛奶吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "ミルクはいりません。",
+          "translation": "不需要牛奶。",
+          "expression_refs": [
+            "ja_wa_irimasen"
+          ],
+          "grammar_refs": [
+            "ja_topic_wa"
+          ]
+        },
+        {
+          "speaker": "barista",
+          "text": "店内ですか、持ち帰りですか。",
+          "translation": "堂食还是带走？"
+        },
+        {
+          "speaker": "learner",
+          "text": "持ち帰りでお願いします。",
+          "translation": "请打包带走。",
+          "expression_refs": [
+            "ja_mochikaeri_de_onegaishimasu"
+          ],
+          "grammar_refs": [
+            "ja_de_onegaishimasu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_coffee_order_oat_milk_to_go_dialogue_01",
+      "task_id": "en_coffee_order_oat_milk_to_go",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "barista",
+          "text": "Hi, what can I get for you?",
+          "translation": "你好，想点什么？",
+          "expression_refs": [
+            "en_what_can_i_get_for_you"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "Do you have oat milk?",
+          "translation": "你们有燕麦奶吗？",
+          "expression_refs": [
+            "en_do_you_have"
+          ],
+          "grammar_refs": [
+            "en_do_you_have_question"
+          ]
+        },
+        {
+          "speaker": "barista",
+          "text": "Yes, we do.",
+          "translation": "有的。"
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I have a latte with oat milk, without sugar?",
+          "translation": "我可以要一杯燕麦奶拿铁，不加糖吗？",
+          "expression_refs": [
+            "en_could_i_have",
+            "en_without_noun"
+          ],
+          "grammar_refs": [
+            "en_could_i_request",
+            "en_without_noun_pattern"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "To go, please.",
+          "translation": "请打包带走。",
+          "expression_refs": [
+            "en_to_go"
+          ],
+          "grammar_refs": [
+            "en_to_go_option"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en_station_buy_one_way_ticket_dialogue_01",
+      "task_id": "en_station_buy_one_way_ticket",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "staff",
+          "text": "Good morning. How can I help you?",
+          "translation": "早上好。有什么可以帮您？"
+        },
+        {
+          "speaker": "learner",
+          "text": "Could I have a one-way ticket to Central Station?",
+          "translation": "我可以买一张去中央车站的单程票吗？",
+          "expression_refs": [
+            "en_could_i_have",
+            "en_one_way_ticket"
+          ],
+          "grammar_refs": [
+            "en_could_i_request",
+            "en_ticket_to_destination"
+          ]
+        },
+        {
+          "speaker": "staff",
+          "text": "Sure. Your train leaves from platform 2.",
+          "translation": "当然。您的车从 2 号站台发车。"
+        },
+        {
+          "speaker": "learner",
+          "text": "Where is platform 2?",
+          "translation": "2 号站台在哪里？",
+          "expression_refs": [
+            "en_where_is"
+          ],
+          "grammar_refs": [
+            "en_where_is_place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_convenience_onigiri_chopsticks_dialogue_01",
+      "task_id": "ja_convenience_onigiri_chopsticks",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "clerk",
+          "text": "いらっしゃいませ。",
+          "translation": "欢迎光临。"
+        },
+        {
+          "speaker": "learner",
+          "text": "これをください。",
+          "translation": "请给我这个。",
+          "expression_refs": [
+            "ja_kore_o_kudasai"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        },
+        {
+          "speaker": "clerk",
+          "text": "袋はご利用ですか。",
+          "translation": "需要袋子吗？"
+        },
+        {
+          "speaker": "learner",
+          "text": "袋はいりません。",
+          "translation": "不需要袋子。",
+          "expression_refs": [
+            "ja_wa_irimasen"
+          ],
+          "grammar_refs": [
+            "ja_topic_wa"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "箸をください。",
+          "translation": "请给我筷子。",
+          "expression_refs": [
+            "ja_hashi_o_kudasai"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja_cafe_order_small_for_here_dialogue_01",
+      "task_id": "ja_cafe_order_small_for_here",
+      "style": "polite_daily",
+      "speed": "natural_slow",
+      "lines": [
+        {
+          "speaker": "barista",
+          "text": "ご注文は？",
+          "translation": "您要点什么？"
+        },
+        {
+          "speaker": "learner",
+          "text": "コーヒーをお願いします。",
+          "translation": "我要咖啡。",
+          "expression_refs": [
+            "ja_item_o_onegaishimasu"
+          ],
+          "grammar_refs": [
+            "ja_particle_o"
+          ]
+        },
+        {
+          "speaker": "barista",
+          "text": "サイズはいかがですか。",
+          "translation": "要什么尺寸？"
+        },
+        {
+          "speaker": "learner",
+          "text": "小さいサイズでお願いします。",
+          "translation": "请给我小杯。",
+          "expression_refs": [
+            "ja_option_de_onegaishimasu"
+          ],
+          "grammar_refs": [
+            "ja_de_onegaishimasu"
+          ]
+        },
+        {
+          "speaker": "learner",
+          "text": "店内でお願いします。",
+          "translation": "请堂食。",
+          "expression_refs": [
+            "ja_option_de_onegaishimasu"
+          ],
+          "grammar_refs": [
+            "ja_de_onegaishimasu"
+          ]
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "en_what_can_i_get_for_you",
+      "language": "en",
+      "text": "What can I get for you?",
+      "translation": "想点什么？",
+      "function": "offer_service",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "What can I get for you?",
+        "What would you like?"
+      ],
+      "naturalness_notes": "Common service phrase used by staff.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_could_i_have",
+      "language": "en",
+      "text": "Could I have {item}?",
+      "translation": "我可以要……吗？",
+      "function": "polite_request",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "food",
+            "drink",
+            "document",
+            "object"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Could I have a latte?",
+        "Could I have the bill?",
+        "Could I have your passport?"
+      ],
+      "naturalness_notes": "Useful in service situations. Softer than 'Give me...'.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_without_noun",
+      "language": "en",
+      "text": "without {noun}",
+      "translation": "不要/不加……",
+      "function": "change_option",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "noun",
+          "allowed_types": [
+            "ingredient",
+            "option",
+            "object"
+          ]
+        }
+      ],
+      "example_variations": [
+        "without sugar",
+        "without milk",
+        "without ice"
+      ],
+      "naturalness_notes": "Short and useful when changing food or drink options.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_i_have_a_reservation",
+      "language": "en",
+      "text": "I have a reservation.",
+      "translation": "我有预订。",
+      "function": "state_booking",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "I have a reservation.",
+        "I have a booking."
+      ],
+      "naturalness_notes": "Common hotel and restaurant check-in phrase.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_may_i_have",
+      "language": "en",
+      "text": "May I have {item}?",
+      "translation": "可以给我……吗？",
+      "function": "polite_request",
+      "formality": "formal",
+      "level": "A2",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "name",
+            "document",
+            "object"
+          ]
+        }
+      ],
+      "example_variations": [
+        "May I have your name?",
+        "May I have your passport?"
+      ],
+      "naturalness_notes": "Often used by service staff.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_my_name_is",
+      "language": "en",
+      "text": "My name is {name}.",
+      "translation": "我叫……。",
+      "function": "introduce_name",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "name",
+          "allowed_types": [
+            "person_name"
+          ]
+        }
+      ],
+      "example_variations": [
+        "My name is Lin.",
+        "My name is Anna."
+      ],
+      "naturalness_notes": "Clear and safe in formal or service contexts.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_here_is",
+      "language": "en",
+      "text": "Here is {item}.",
+      "translation": "这是……。",
+      "function": "give_item",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "document",
+            "object"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Here is my passport.",
+        "Here is my ID."
+      ],
+      "naturalness_notes": "Useful when handing something to someone.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_kore_o_kudasai",
+      "language": "ja",
+      "text": "これをください。",
+      "translation": "请给我这个。",
+      "function": "request_item",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "これをください。",
+        "水をください。",
+        "メニューをください。"
+      ],
+      "naturalness_notes": "Simple and useful for buying or asking for objects.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_te_kudasai",
+      "language": "ja",
+      "text": "{te_form}ください。",
+      "translation": "请做……",
+      "function": "request_action",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "te_form",
+          "allowed_types": [
+            "verb_te_form"
+          ]
+        }
+      ],
+      "example_variations": [
+        "温めてください。",
+        "待ってください。",
+        "書いてください。"
+      ],
+      "naturalness_notes": "Core request pattern. Should be taught through concrete actions.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_wa_irimasen",
+      "language": "ja",
+      "text": "{item}はいりません。",
+      "translation": "不需要……",
+      "function": "decline_politely",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "object",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "袋はいりません。",
+        "レシートはいりません。"
+      ],
+      "naturalness_notes": "Short, polite way to decline an item.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_menu_o_kudasai",
+      "language": "ja",
+      "text": "メニューをください。",
+      "translation": "请给我菜单。",
+      "function": "request_item",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "メニューをください。",
+        "水をください。"
+      ],
+      "naturalness_notes": "A specific instance of をください for restaurants.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_item_o_onegaishimasu",
+      "language": "ja",
+      "text": "{item}をお願いします。",
+      "translation": "我要/麻烦给我……",
+      "function": "order_item",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "food",
+            "drink",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "ラーメンをお願いします。",
+        "コーヒーをお願いします。"
+      ],
+      "naturalness_notes": "Very common and natural when ordering.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_te_mo_ii_desu_ka",
+      "language": "ja",
+      "text": "{te_form}もいいですか。",
+      "translation": "可以做……吗？",
+      "function": "ask_permission",
+      "formality": "polite_daily",
+      "level": "N4",
+      "slots": [
+        {
+          "name": "te_form",
+          "allowed_types": [
+            "verb_te_form"
+          ]
+        }
+      ],
+      "example_variations": [
+        "座ってもいいですか。",
+        "写真を撮ってもいいですか。",
+        "水をもらってもいいですか。"
+      ],
+      "naturalness_notes": "Useful for permission and polite requests.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_atatamemasu_ka",
+      "language": "ja",
+      "text": "温めますか。",
+      "translation": "需要加热吗？",
+      "function": "offer_service",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "温めますか。"
+      ],
+      "naturalness_notes": "Common convenience store clerk phrase.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_where_is",
+      "language": "en",
+      "text": "Where is {place}?",
+      "translation": "……在哪里？",
+      "function": "ask_location",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "place",
+          "allowed_types": [
+            "place",
+            "platform",
+            "room"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Where is platform 4?",
+        "Where is the restroom?",
+        "Where is the front desk?"
+      ],
+      "naturalness_notes": "Simple location question. Useful before learning longer direction patterns.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_how_do_i_get_to",
+      "language": "en",
+      "text": "How do I get to {place}?",
+      "translation": "我怎么去……？",
+      "function": "ask_route",
+      "formality": "neutral",
+      "level": "A2",
+      "slots": [
+        {
+          "name": "place",
+          "allowed_types": [
+            "place",
+            "station",
+            "platform"
+          ]
+        }
+      ],
+      "example_variations": [
+        "How do I get to platform 4?",
+        "How do I get to the station?",
+        "How do I get to the hotel?"
+      ],
+      "naturalness_notes": "More useful than only asking 'where' when the learner needs a route.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_i_need",
+      "language": "en",
+      "text": "I need {item}.",
+      "translation": "我需要……。",
+      "function": "state_need",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "object",
+            "medicine",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "I need medicine.",
+        "I need something for a cold.",
+        "I need a ticket."
+      ],
+      "naturalness_notes": "Direct but acceptable in practical service situations.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_do_you_have",
+      "language": "en",
+      "text": "Do you have {item}?",
+      "translation": "你们有……吗？",
+      "function": "ask_availability",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "object",
+            "food",
+            "medicine"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Do you have medicine without sugar?",
+        "Do you have soy milk?",
+        "Do you have a map?"
+      ],
+      "naturalness_notes": "Useful in shops, pharmacies, restaurants, and travel desks.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_that_is_all",
+      "language": "en",
+      "text": "That's all for now.",
+      "translation": "目前就这些。",
+      "function": "finish_order",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "That's all for now.",
+        "That's all, thank you."
+      ],
+      "naturalness_notes": "A natural way to close an order without sounding abrupt.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_could_i_get_the_bill",
+      "language": "en",
+      "text": "Could I get the bill, please?",
+      "translation": "可以给我账单吗？",
+      "function": "ask_for_bill",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "Could I get the bill, please?",
+        "Could I get the check, please?"
+      ],
+      "naturalness_notes": "In the US, 'check' is also common; in many other places, 'bill' is common.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_doko_desu_ka",
+      "language": "ja",
+      "text": "{place}はどこですか。",
+      "translation": "……在哪里？",
+      "function": "ask_location",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "place",
+          "allowed_types": [
+            "place",
+            "platform",
+            "room"
+          ]
+        }
+      ],
+      "example_variations": [
+        "3番線はどこですか。",
+        "トイレはどこですか。",
+        "ホテルはどこですか。"
+      ],
+      "naturalness_notes": "Core location question. The topic marker は makes the place the focus.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_made_ikimasu",
+      "language": "ja",
+      "text": "{place}まで行きます。",
+      "translation": "我要去……。",
+      "function": "state_destination",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "place",
+          "allowed_types": [
+            "place",
+            "station"
+          ]
+        }
+      ],
+      "example_variations": [
+        "新宿まで行きます。",
+        "東京駅まで行きます。"
+      ],
+      "naturalness_notes": "Useful when explaining destination to station staff or a driver.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_yoyaku_shite_imasu",
+      "language": "ja",
+      "text": "予約しています。",
+      "translation": "我有预订。",
+      "function": "state_booking",
+      "formality": "polite_daily",
+      "level": "N4",
+      "slots": [],
+      "example_variations": [
+        "予約しています。",
+        "予約をしています。"
+      ],
+      "naturalness_notes": "Natural at hotels and restaurants when the booking already exists.",
+      "review_priority": "high"
+    },
+    {
+      "id": "ja_namae_wa",
+      "language": "ja",
+      "text": "名前は{name}です。",
+      "translation": "名字是……。",
+      "function": "give_name",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "name",
+          "allowed_types": [
+            "person_name"
+          ]
+        }
+      ],
+      "example_variations": [
+        "名前はリンです。",
+        "名前は田中です。"
+      ],
+      "naturalness_notes": "A simple answer to お名前は？ in service contexts.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_kore_desu",
+      "language": "ja",
+      "text": "これです。",
+      "translation": "是这个。",
+      "function": "show_item",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "これです。",
+        "パスポートはこれです。"
+      ],
+      "naturalness_notes": "Short and natural when showing an object already in hand.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_mochikaeri_de_onegaishimasu",
+      "language": "ja",
+      "text": "持ち帰りでお願いします。",
+      "translation": "请打包带走。",
+      "function": "choose_takeout",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "持ち帰りでお願いします。",
+        "店内でお願いします。"
+      ],
+      "naturalness_notes": "The で marks the chosen option or manner.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_to_go",
+      "language": "en",
+      "text": "To go, please.",
+      "translation": "请打包带走。",
+      "function": "choose_takeout",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "To go, please.",
+        "For here, please."
+      ],
+      "naturalness_notes": "Short and natural in cafes and quick-service restaurants.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "en_one_way_ticket",
+      "language": "en",
+      "text": "a one-way ticket to {place}",
+      "translation": "一张去……的单程票",
+      "function": "request_ticket",
+      "formality": "neutral",
+      "level": "A2",
+      "slots": [
+        {
+          "name": "place",
+          "allowed_types": [
+            "station",
+            "city",
+            "destination"
+          ]
+        }
+      ],
+      "example_variations": [
+        "a one-way ticket to Central Station",
+        "a one-way ticket to Oxford"
+      ],
+      "naturalness_notes": "A compact noun phrase that works inside polite requests.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_hashi_o_kudasai",
+      "language": "ja",
+      "text": "箸をください。",
+      "translation": "请给我筷子。",
+      "function": "request_item",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [],
+      "example_variations": [
+        "箸をください。",
+        "スプーンをください。"
+      ],
+      "naturalness_notes": "A concrete reusable instance of をください for small items.",
+      "review_priority": "medium"
+    },
+    {
+      "id": "ja_option_de_onegaishimasu",
+      "language": "ja",
+      "text": "{option}でお願いします。",
+      "translation": "请按……选项。",
+      "function": "choose_option",
+      "formality": "polite_daily",
+      "level": "N5",
+      "slots": [
+        {
+          "name": "option",
+          "allowed_types": [
+            "size",
+            "place_option",
+            "service_option"
+          ]
+        }
+      ],
+      "example_variations": [
+        "小さいサイズでお願いします。",
+        "店内でお願いします。",
+        "持ち帰りでお願いします。"
+      ],
+      "naturalness_notes": "Useful when choosing size, dine-in/takeout, or another service option.",
+      "review_priority": "high"
+    },
+    {
+      "id": "en_id_like_item",
+      "language": "en",
+      "text": "I'd like {item}, please.",
+      "translation": "我想要……，谢谢。",
+      "function": "polite_request",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "food",
+            "drink",
+            "room",
+            "ticket",
+            "medicine",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "I'd like a coffee, please.",
+        "I'd like a room, please.",
+        "I'd like a ticket, please."
+      ],
+      "common_errors": [
+        "Avoid 'I like a coffee' when making a request; use 'I'd like'."
+      ],
+      "naturalness_notes": "A high-value service phrase that is softer than 'I want'.",
+      "review_priority": "high",
+      "source_candidate_ids": [
+        "expr_en_7e839eca9b58b1"
+      ],
+      "source_refs": [
+        "tatoeba_manythings_jpn_eng",
+        "cefrj_1_6",
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_how_much_is_item",
+      "language": "en",
+      "text": "How much is {item}?",
+      "translation": "……多少钱？",
+      "function": "ask_price",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "item",
+          "allowed_types": [
+            "food",
+            "drink",
+            "ticket",
+            "medicine",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "How much is the coffee?",
+        "How much is the ticket?",
+        "How much is this medicine?"
+      ],
+      "common_errors": [
+        "Use 'How much is...', not 'How many is...' for a price."
+      ],
+      "naturalness_notes": "Direct and natural for asking the price of one item.",
+      "review_priority": "high",
+      "source_candidate_ids": [
+        "expr_en_9eeeb4711f1b37"
+      ],
+      "source_refs": [
+        "tatoeba_manythings_jpn_eng",
+        "cefrj_1_6",
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_can_i_pay_by_card",
+      "language": "en",
+      "text": "Can I pay by card?",
+      "translation": "可以刷卡吗？",
+      "function": "ask_payment_method",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "Can I pay by card?",
+        "Can I pay in cash?",
+        "Can I pay here?"
+      ],
+      "common_errors": [
+        "Use 'pay by card' or 'pay in cash', not 'pay with cash card'."
+      ],
+      "naturalness_notes": "Common in cafes, hotels, stations, pharmacies, and restaurants.",
+      "review_priority": "high",
+      "source_candidate_ids": [],
+      "source_refs": [
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_excuse_me_attention",
+      "language": "en",
+      "text": "Excuse me.",
+      "translation": "不好意思；劳驾。",
+      "function": "get_attention",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "Excuse me. Where is the station?",
+        "Excuse me. Can you help me?",
+        "Excuse me. Is this seat free?"
+      ],
+      "common_errors": [
+        "Use 'Excuse me' to get attention; use 'I'm sorry' mainly to apologize."
+      ],
+      "naturalness_notes": "A useful opener before asking staff or another traveler for help.",
+      "review_priority": "high",
+      "source_candidate_ids": [
+        "expr_en_d31da77a819874"
+      ],
+      "source_refs": [
+        "tatoeba_manythings_jpn_eng",
+        "cefrj_1_6",
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_what_time_is_event",
+      "language": "en",
+      "text": "What time is {event}?",
+      "translation": "……是几点？",
+      "function": "ask_time",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "event",
+          "allowed_types": [
+            "train",
+            "breakfast",
+            "checkout",
+            "service"
+          ]
+        }
+      ],
+      "example_variations": [
+        "What time is breakfast?",
+        "What time is checkout?",
+        "What time is the next train?"
+      ],
+      "common_errors": [
+        "Use 'What time is...', not 'When time is...'."
+      ],
+      "naturalness_notes": "Useful for schedules at hotels and stations.",
+      "review_priority": "high",
+      "source_candidate_ids": [
+        "expr_en_b10c0236c8d084"
+      ],
+      "source_refs": [
+        "tatoeba_manythings_jpn_eng",
+        "cefrj_1_6",
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_is_there_place",
+      "language": "en",
+      "text": "Is there {place_or_service}?",
+      "translation": "有……吗？",
+      "function": "ask_existence",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "place_or_service",
+          "allowed_types": [
+            "place",
+            "facility",
+            "service",
+            "option"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Is there a toilet?",
+        "Is there a pharmacy nearby?",
+        "Is there a table by the window?"
+      ],
+      "common_errors": [
+        "Use 'Is there' with one thing and 'Are there' with plural things."
+      ],
+      "naturalness_notes": "A compact way to ask whether a place, facility, or option exists.",
+      "review_priority": "high",
+      "source_candidate_ids": [
+        "expr_en_66859fdffdaf6a"
+      ],
+      "source_refs": [
+        "tatoeba_manythings_jpn_eng",
+        "cefrj_1_6",
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_for_here_or_to_go",
+      "language": "en",
+      "text": "For here or to go?",
+      "translation": "在这里吃还是带走？",
+      "function": "confirm_takeout",
+      "formality": "polite_daily",
+      "level": "A1",
+      "slots": [],
+      "example_variations": [
+        "For here or to go?",
+        "For here, please.",
+        "To go, please."
+      ],
+      "common_errors": [
+        "In this fixed service phrase, use 'to go', not 'take away' in North American English."
+      ],
+      "naturalness_notes": "Common staff question in cafes and quick-service restaurants.",
+      "review_priority": "medium",
+      "source_candidate_ids": [],
+      "source_refs": [
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "en_turn_direction",
+      "language": "en",
+      "text": "Turn {direction}.",
+      "translation": "向……转。",
+      "function": "give_direction",
+      "formality": "neutral",
+      "level": "A1",
+      "slots": [
+        {
+          "name": "direction",
+          "allowed_types": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "example_variations": [
+        "Turn right.",
+        "Turn left at the door.",
+        "Turn right after the elevator."
+      ],
+      "common_errors": [
+        "Say 'turn left/right', not 'turn to left/right' in simple directions."
+      ],
+      "naturalness_notes": "Basic route instruction for stations and hotel corridors.",
+      "review_priority": "medium",
+      "source_candidate_ids": [],
+      "source_refs": [
+        "project_seed_v1"
+      ],
+      "review_status": "approved"
+    }
+  ],
+  "grammar_points": [
+    {
+      "id": "en_could_i_request",
+      "language": "en",
+      "title": "Could I...? for polite requests",
+      "level": "A1",
+      "form": "Could I + verb/base phrase?",
+      "meaning": "Used to ask for something politely.",
+      "usage": "Use in service situations or when asking permission.",
+      "common_errors": [
+        "Using 'I want...' when a softer request is expected."
+      ],
+      "linked_expressions": [
+        "en_could_i_have"
+      ],
+      "linked_scenarios": [
+        "en_daily_coffee_shop",
+        "en_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "en_without_noun_pattern",
+      "language": "en",
+      "title": "without + noun",
+      "level": "A1",
+      "form": "without + noun",
+      "meaning": "Excludes an ingredient, option, or object.",
+      "usage": "Common in food and drink orders.",
+      "common_errors": [
+        "Saying 'no sugar' is understandable but less complete than 'without sugar'."
+      ],
+      "linked_expressions": [
+        "en_without_noun"
+      ],
+      "linked_scenarios": [
+        "en_daily_coffee_shop"
+      ]
+    },
+    {
+      "id": "en_have_a_noun",
+      "language": "en",
+      "title": "I have a...",
+      "level": "A1",
+      "form": "I have a + noun",
+      "meaning": "States possession or an arrangement.",
+      "usage": "Use for reservations, tickets, questions, and documents.",
+      "common_errors": [
+        "Forgetting article 'a' before singular count nouns."
+      ],
+      "linked_expressions": [
+        "en_i_have_a_reservation"
+      ],
+      "linked_scenarios": [
+        "en_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "en_here_is_noun",
+      "language": "en",
+      "title": "Here is...",
+      "level": "A1",
+      "form": "Here is + noun",
+      "meaning": "Used when giving or showing something.",
+      "usage": "Useful at hotels, airports, and offices.",
+      "common_errors": [
+        "Using 'This is' when handing an item is possible but less action-focused."
+      ],
+      "linked_expressions": [
+        "en_here_is"
+      ],
+      "linked_scenarios": [
+        "en_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "ja_particle_o",
+      "language": "ja",
+      "title": "Particle を",
+      "level": "N5",
+      "form": "noun + を + verb",
+      "meaning": "Marks the object of an action.",
+      "usage": "Used in requests like これをください and メニューをください.",
+      "common_errors": [
+        "Dropping を after the object."
+      ],
+      "linked_expressions": [
+        "ja_kore_o_kudasai",
+        "ja_menu_o_kudasai",
+        "ja_item_o_onegaishimasu"
+      ],
+      "linked_scenarios": [
+        "ja_travel_convenience_store",
+        "ja_daily_restaurant_ordering"
+      ]
+    },
+    {
+      "id": "ja_te_form_kudasai",
+      "language": "ja",
+      "title": "て-form + ください",
+      "level": "N5",
+      "form": "verb て-form + ください",
+      "meaning": "Please do an action.",
+      "usage": "Used to ask someone to do something politely.",
+      "common_errors": [
+        "Using dictionary form before ください instead of て-form."
+      ],
+      "linked_expressions": [
+        "ja_te_kudasai"
+      ],
+      "linked_scenarios": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_topic_wa",
+      "language": "ja",
+      "title": "Particle は for topic",
+      "level": "N5",
+      "form": "topic + は",
+      "meaning": "Marks what the sentence is about.",
+      "usage": "Useful in short replies like 袋はいりません.",
+      "common_errors": [
+        "Confusing は and が in early sentences."
+      ],
+      "linked_expressions": [
+        "ja_wa_irimasen"
+      ],
+      "linked_scenarios": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_te_mo_ii_desu_ka",
+      "language": "ja",
+      "title": "て-form + もいいですか",
+      "level": "N4",
+      "form": "verb て-form + もいいですか",
+      "meaning": "May I do something?",
+      "usage": "Used to ask permission or make a soft request.",
+      "common_errors": [
+        "Forgetting も before いいですか."
+      ],
+      "linked_expressions": [
+        "ja_te_mo_ii_desu_ka"
+      ],
+      "linked_scenarios": [
+        "ja_daily_restaurant_ordering"
+      ]
+    },
+    {
+      "id": "en_where_is_place",
+      "language": "en",
+      "title": "Where is + place?",
+      "level": "A1",
+      "form": "Where is + place?",
+      "meaning": "Asks for the location of a place.",
+      "usage": "Use for stations, rooms, counters, and facilities.",
+      "common_errors": [
+        "Using 'where are' with one singular place."
+      ],
+      "linked_expressions": [
+        "en_where_is"
+      ],
+      "linked_scenarios": [
+        "en_travel_station_directions"
+      ]
+    },
+    {
+      "id": "en_how_do_i_get_to_place",
+      "language": "en",
+      "title": "How do I get to...?",
+      "level": "A2",
+      "form": "How do I get to + place?",
+      "meaning": "Asks for a route or direction.",
+      "usage": "Use when the learner needs steps, not only a location.",
+      "common_errors": [
+        "Saying 'How go to...' without auxiliary do."
+      ],
+      "linked_expressions": [
+        "en_how_do_i_get_to"
+      ],
+      "linked_scenarios": [
+        "en_travel_station_directions"
+      ]
+    },
+    {
+      "id": "en_i_need_noun",
+      "language": "en",
+      "title": "I need + noun",
+      "level": "A1",
+      "form": "I need + noun phrase.",
+      "meaning": "States a practical need.",
+      "usage": "Use in shops, pharmacies, and travel help desks.",
+      "common_errors": [
+        "Using a verb directly after need when a noun phrase is expected."
+      ],
+      "linked_expressions": [
+        "en_i_need"
+      ],
+      "linked_scenarios": [
+        "en_daily_pharmacy_medicine"
+      ]
+    },
+    {
+      "id": "en_do_you_have_question",
+      "language": "en",
+      "title": "Do you have...?",
+      "level": "A1",
+      "form": "Do you have + noun phrase?",
+      "meaning": "Asks whether something is available.",
+      "usage": "Use in stores, restaurants, pharmacies, and counters.",
+      "common_errors": [
+        "Saying 'You have...?' in situations where a full question sounds clearer."
+      ],
+      "linked_expressions": [
+        "en_do_you_have"
+      ],
+      "linked_scenarios": [
+        "en_daily_pharmacy_medicine"
+      ]
+    },
+    {
+      "id": "en_that_is_all_phrase",
+      "language": "en",
+      "title": "That's all",
+      "level": "A1",
+      "form": "That's all / That's all for now.",
+      "meaning": "Signals that an order or request is complete.",
+      "usage": "Use after ordering or listing what you need.",
+      "common_errors": [
+        "Ending with only 'no' when the server asks 'anything else?'."
+      ],
+      "linked_expressions": [
+        "en_that_is_all"
+      ],
+      "linked_scenarios": [
+        "en_daily_restaurant_bill"
+      ]
+    },
+    {
+      "id": "en_could_i_get_request",
+      "language": "en",
+      "title": "Could I get...?",
+      "level": "A1",
+      "form": "Could I get + noun phrase?",
+      "meaning": "Polite request for an item or service.",
+      "usage": "Use in restaurants, cafes, counters, and service interactions.",
+      "common_errors": [
+        "Using 'give me' when a softer service request is expected."
+      ],
+      "linked_expressions": [
+        "en_could_i_get_the_bill"
+      ],
+      "linked_scenarios": [
+        "en_daily_restaurant_bill"
+      ]
+    },
+    {
+      "id": "ja_place_wa_doko",
+      "language": "ja",
+      "title": "Place はどこですか",
+      "level": "N5",
+      "form": "place + は + どこですか",
+      "meaning": "Asks where a place is.",
+      "usage": "Use for stations, restrooms, hotel desks, and shops.",
+      "common_errors": [
+        "Dropping は and making the place less clear."
+      ],
+      "linked_expressions": [
+        "ja_doko_desu_ka"
+      ],
+      "linked_scenarios": [
+        "ja_travel_train_station"
+      ]
+    },
+    {
+      "id": "ja_made_destination",
+      "language": "ja",
+      "title": "Destination まで",
+      "level": "N5",
+      "form": "place + まで + 行きます",
+      "meaning": "Shows the destination up to which someone goes.",
+      "usage": "Use when saying where you are going.",
+      "common_errors": [
+        "Using に when the focus is the endpoint of travel."
+      ],
+      "linked_expressions": [
+        "ja_made_ikimasu"
+      ],
+      "linked_scenarios": [
+        "ja_travel_train_station"
+      ]
+    },
+    {
+      "id": "ja_te_imasu_state",
+      "language": "ja",
+      "title": "ています for current state",
+      "level": "N4",
+      "form": "verb て-form + います",
+      "meaning": "Can describe an ongoing state or existing arrangement.",
+      "usage": "Use in 予約しています to say a reservation exists.",
+      "common_errors": [
+        "Translating word by word as 'I am reserving'."
+      ],
+      "linked_expressions": [
+        "ja_yoyaku_shite_imasu"
+      ],
+      "linked_scenarios": [
+        "ja_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "ja_de_onegaishimasu",
+      "language": "ja",
+      "title": "Option でお願いします",
+      "level": "N5",
+      "form": "option + で + お願いします",
+      "meaning": "Chooses an option or manner politely.",
+      "usage": "Use for takeout, dine-in, payment method, or size choices.",
+      "common_errors": [
+        "Using を when choosing an option rather than ordering an object."
+      ],
+      "linked_expressions": [
+        "ja_mochikaeri_de_onegaishimasu",
+        "ja_option_de_onegaishimasu"
+      ],
+      "linked_scenarios": [
+        "ja_daily_cafe_order"
+      ]
+    },
+    {
+      "id": "en_to_go_option",
+      "language": "en",
+      "title": "To go / for here",
+      "level": "A1",
+      "form": "To go, please. / For here, please.",
+      "meaning": "Chooses takeaway or dine-in service.",
+      "usage": "Use after ordering in cafes and quick-service restaurants.",
+      "common_errors": [
+        "Saying only 'go' instead of the fixed phrase 'to go'."
+      ],
+      "linked_expressions": [
+        "en_to_go"
+      ],
+      "linked_scenarios": [
+        "en_daily_coffee_shop"
+      ]
+    },
+    {
+      "id": "en_ticket_to_destination",
+      "language": "en",
+      "title": "ticket to + destination",
+      "level": "A2",
+      "form": "a ticket to + destination",
+      "meaning": "Names the destination for a ticket.",
+      "usage": "Use inside a larger polite request, such as 'Could I have...?'",
+      "common_errors": [
+        "Using 'ticket for' when the destination is better expressed with 'to'."
+      ],
+      "linked_expressions": [
+        "en_one_way_ticket"
+      ],
+      "linked_scenarios": [
+        "en_travel_station_directions"
+      ]
+    }
+  ],
+  "vocabulary_items": [
+    {
+      "id": "en_vocab_latte",
+      "language": "en",
+      "lemma": "latte",
+      "surface_forms": [
+        "latte"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "拿铁",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ]
+    },
+    {
+      "id": "en_vocab_sugar",
+      "language": "en",
+      "lemma": "sugar",
+      "surface_forms": [
+        "sugar"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "糖",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ]
+    },
+    {
+      "id": "en_vocab_reservation",
+      "language": "en",
+      "lemma": "reservation",
+      "surface_forms": [
+        "reservation",
+        "booking"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "预订",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "en_vocab_passport",
+      "language": "en",
+      "lemma": "passport",
+      "surface_forms": [
+        "passport"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "护照",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "ja_vocab_kore",
+      "language": "ja",
+      "lemma": "これ",
+      "surface_forms": [
+        "これ"
+      ],
+      "reading": "これ",
+      "part_of_speech": "pronoun",
+      "meaning": "这个",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_vocab_fukuro",
+      "language": "ja",
+      "lemma": "袋",
+      "surface_forms": [
+        "袋"
+      ],
+      "reading": "ふくろ",
+      "part_of_speech": "noun",
+      "meaning": "袋子",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_vocab_atatameru",
+      "language": "ja",
+      "lemma": "温める",
+      "surface_forms": [
+        "温めます",
+        "温めて"
+      ],
+      "reading": "あたためる",
+      "part_of_speech": "verb",
+      "meaning": "加热",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_vocab_menu",
+      "language": "ja",
+      "lemma": "メニュー",
+      "surface_forms": [
+        "メニュー"
+      ],
+      "reading": "メニュー",
+      "part_of_speech": "noun",
+      "meaning": "菜单",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_daily_restaurant_ordering"
+      ]
+    },
+    {
+      "id": "ja_vocab_ramen",
+      "language": "ja",
+      "lemma": "ラーメン",
+      "surface_forms": [
+        "ラーメン"
+      ],
+      "reading": "ラーメン",
+      "part_of_speech": "noun",
+      "meaning": "拉面",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_daily_restaurant_ordering"
+      ]
+    },
+    {
+      "id": "ja_vocab_mizu",
+      "language": "ja",
+      "lemma": "水",
+      "surface_forms": [
+        "水"
+      ],
+      "reading": "みず",
+      "part_of_speech": "noun",
+      "meaning": "水",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_daily_restaurant_ordering"
+      ]
+    },
+    {
+      "id": "en_vocab_platform",
+      "language": "en",
+      "lemma": "platform",
+      "surface_forms": [
+        "platform"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "站台",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ]
+    },
+    {
+      "id": "en_vocab_medicine",
+      "language": "en",
+      "lemma": "medicine",
+      "surface_forms": [
+        "medicine"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "药",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ]
+    },
+    {
+      "id": "en_vocab_bill",
+      "language": "en",
+      "lemma": "bill",
+      "surface_forms": [
+        "bill",
+        "check"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "账单",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ]
+    },
+    {
+      "id": "ja_vocab_bansen",
+      "language": "ja",
+      "lemma": "番線",
+      "surface_forms": [
+        "3番線"
+      ],
+      "reading": "ばんせん",
+      "part_of_speech": "noun",
+      "meaning": "站台/线路",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_train_station"
+      ]
+    },
+    {
+      "id": "ja_vocab_yoyaku",
+      "language": "ja",
+      "lemma": "予約",
+      "surface_forms": [
+        "予約"
+      ],
+      "reading": "よやく",
+      "part_of_speech": "noun",
+      "meaning": "预订",
+      "level": "N4",
+      "scenario_refs": [
+        "ja_travel_hotel_checkin"
+      ]
+    },
+    {
+      "id": "ja_vocab_mochikaeri",
+      "language": "ja",
+      "lemma": "持ち帰り",
+      "surface_forms": [
+        "持ち帰り"
+      ],
+      "reading": "もちかえり",
+      "part_of_speech": "noun",
+      "meaning": "外带",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_daily_cafe_order"
+      ]
+    },
+    {
+      "id": "en_vocab_oat_milk",
+      "language": "en",
+      "lemma": "oat milk",
+      "surface_forms": [
+        "oat milk"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "燕麦奶",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ]
+    },
+    {
+      "id": "en_vocab_one_way_ticket",
+      "language": "en",
+      "lemma": "one-way ticket",
+      "surface_forms": [
+        "one-way ticket"
+      ],
+      "part_of_speech": "noun",
+      "meaning": "单程票",
+      "level": "A2",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ]
+    },
+    {
+      "id": "ja_vocab_onigiri",
+      "language": "ja",
+      "lemma": "おにぎり",
+      "surface_forms": [
+        "おにぎり"
+      ],
+      "reading": "おにぎり",
+      "part_of_speech": "noun",
+      "meaning": "饭团",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_vocab_hashi",
+      "language": "ja",
+      "lemma": "箸",
+      "surface_forms": [
+        "箸"
+      ],
+      "reading": "はし",
+      "part_of_speech": "noun",
+      "meaning": "筷子",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_travel_convenience_store"
+      ]
+    },
+    {
+      "id": "ja_vocab_size",
+      "language": "ja",
+      "lemma": "サイズ",
+      "surface_forms": [
+        "サイズ",
+        "小さいサイズ"
+      ],
+      "reading": "サイズ",
+      "part_of_speech": "noun",
+      "meaning": "尺寸",
+      "level": "N5",
+      "scenario_refs": [
+        "ja_daily_cafe_order"
+      ]
+    },
+    {
+      "id": "en_vocab_water",
+      "language": "en",
+      "lemma": "water",
+      "surface_forms": [
+        "water"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "水",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_e21e303401c140",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_card",
+      "language": "en",
+      "lemma": "card",
+      "surface_forms": [
+        "card"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "卡；银行卡",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop",
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_b746c96faaa251",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_price",
+      "language": "en",
+      "lemma": "price",
+      "surface_forms": [
+        "price"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "价格",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_13f0cdae62a5a6",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_help",
+      "language": "en",
+      "lemma": "help",
+      "surface_forms": [
+        "help"
+      ],
+      "reading": null,
+      "part_of_speech": "verb",
+      "meaning": "帮助",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_c3012adde42f23",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_toilet",
+      "language": "en",
+      "lemma": "toilet",
+      "surface_forms": [
+        "toilet"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "洗手间",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_18bc3c00452fbe",
+      "source_refs": [
+        "cefrj_1_6"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_drink",
+      "language": "en",
+      "lemma": "drink",
+      "surface_forms": [
+        "drink"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "饮料",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop",
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_5a709aae09c2bb",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_coffee",
+      "language": "en",
+      "lemma": "coffee",
+      "surface_forms": [
+        "coffee"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "咖啡",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_102abf24ea606a",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_tea",
+      "language": "en",
+      "lemma": "tea",
+      "surface_forms": [
+        "tea"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "茶",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_e7d35a8f0abd9d",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_milk",
+      "language": "en",
+      "lemma": "milk",
+      "surface_forms": [
+        "milk"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "牛奶",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_e9194bb7177230",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_ice",
+      "language": "en",
+      "lemma": "ice",
+      "surface_forms": [
+        "ice"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "冰",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_37bdf6f8b764b9",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_cup",
+      "language": "en",
+      "lemma": "cup",
+      "surface_forms": [
+        "cup"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "杯子",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_39dd81ca76be62",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_small",
+      "language": "en",
+      "lemma": "small",
+      "surface_forms": [
+        "small"
+      ],
+      "reading": null,
+      "part_of_speech": "adjective",
+      "meaning": "小的；小杯",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_69024bbc0f1c7e",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_large",
+      "language": "en",
+      "lemma": "large",
+      "surface_forms": [
+        "large"
+      ],
+      "reading": null,
+      "part_of_speech": "adjective",
+      "meaning": "大的；大杯",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_0d94fcbdeb10bd",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_hot",
+      "language": "en",
+      "lemma": "hot",
+      "surface_forms": [
+        "hot"
+      ],
+      "reading": null,
+      "part_of_speech": "adjective",
+      "meaning": "热的",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_coffee_shop"
+      ],
+      "source_candidate_id": "lex_en_211d02a75d29ba",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_hotel",
+      "language": "en",
+      "lemma": "hotel",
+      "surface_forms": [
+        "hotel"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "酒店",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_975be72878140c",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_room",
+      "language": "en",
+      "lemma": "room",
+      "surface_forms": [
+        "room"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "房间",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_7313a134c38c14",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_key",
+      "language": "en",
+      "lemma": "key",
+      "surface_forms": [
+        "key"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "钥匙；房卡",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_b8d06b894b512d",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_night",
+      "language": "en",
+      "lemma": "night",
+      "surface_forms": [
+        "night"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "夜晚；住宿一晚",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_89c8a11edc05cc",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_breakfast",
+      "language": "en",
+      "lemma": "breakfast",
+      "surface_forms": [
+        "breakfast"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "早餐",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_605f489b395a1b",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_floor",
+      "language": "en",
+      "lemma": "floor",
+      "surface_forms": [
+        "floor"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "楼层",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_922bc9b62499c2",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_name",
+      "language": "en",
+      "lemma": "name",
+      "surface_forms": [
+        "name"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "名字",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_bc8cd5bce31f70",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_bed",
+      "language": "en",
+      "lemma": "bed",
+      "surface_forms": [
+        "bed"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "床",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_2db0c2415e05be",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_door",
+      "language": "en",
+      "lemma": "door",
+      "surface_forms": [
+        "door"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "门；车门",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_c3dec28d84cccc",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_number",
+      "language": "en",
+      "lemma": "number",
+      "surface_forms": [
+        "number"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "号码；编号",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_e571b85cbf86b9",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_bag",
+      "language": "en",
+      "lemma": "bag",
+      "surface_forms": [
+        "bag"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "包；行李袋",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_hotel_checkin"
+      ],
+      "source_candidate_id": "lex_en_06c2cfee66af5b",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_train",
+      "language": "en",
+      "lemma": "train",
+      "surface_forms": [
+        "train"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "火车",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_8755a1ec62947c",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_ticket",
+      "language": "en",
+      "lemma": "ticket",
+      "surface_forms": [
+        "ticket"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "票；车票",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_be2ef028cbe5bf",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_station",
+      "language": "en",
+      "lemma": "station",
+      "surface_forms": [
+        "station"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "车站",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_fd0365cc2f135d",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_map",
+      "language": "en",
+      "lemma": "map",
+      "surface_forms": [
+        "map"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "地图",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_3e0789628c4352",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_line",
+      "language": "en",
+      "lemma": "line",
+      "surface_forms": [
+        "line"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "线路；排队队伍",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_b901fafdb23681",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_right",
+      "language": "en",
+      "lemma": "right",
+      "surface_forms": [
+        "right"
+      ],
+      "reading": null,
+      "part_of_speech": "adjective",
+      "meaning": "右边的；向右",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_922c2c5881e5f3",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_straight",
+      "language": "en",
+      "lemma": "straight",
+      "surface_forms": [
+        "straight"
+      ],
+      "reading": null,
+      "part_of_speech": "adverb",
+      "meaning": "直走；径直",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_70e93f7d766a9d",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_time",
+      "language": "en",
+      "lemma": "time",
+      "surface_forms": [
+        "time"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "时间",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_53674fa64052bc",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_minute",
+      "language": "en",
+      "lemma": "minute",
+      "surface_forms": [
+        "minute"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "分钟",
+      "level": "A1",
+      "scenario_refs": [
+        "en_travel_station_directions"
+      ],
+      "source_candidate_id": "lex_en_2f611279e8c194",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_headache",
+      "language": "en",
+      "lemma": "headache",
+      "surface_forms": [
+        "headache"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "头痛",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_6d0b1e379e9a29",
+      "source_refs": [
+        "cefrj_1_6"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_fever",
+      "language": "en",
+      "lemma": "fever",
+      "surface_forms": [
+        "fever"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "发烧",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_397b2e1810c692",
+      "source_refs": [
+        "cefrj_1_6"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_cold",
+      "language": "en",
+      "lemma": "cold",
+      "surface_forms": [
+        "cold"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "感冒",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_a1c1f5b9d40a47",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_cream",
+      "language": "en",
+      "lemma": "cream",
+      "surface_forms": [
+        "cream"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "乳膏；药膏",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_d92360acf12e95",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_morning",
+      "language": "en",
+      "lemma": "morning",
+      "surface_forms": [
+        "morning"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "早晨",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_aaf596ee0a8b75",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_evening",
+      "language": "en",
+      "lemma": "evening",
+      "surface_forms": [
+        "evening"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "晚上",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_9f29928d25ab2b",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_day",
+      "language": "en",
+      "lemma": "day",
+      "surface_forms": [
+        "day"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "一天；白天",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_7f65b37ebd4119",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_body",
+      "language": "en",
+      "lemma": "body",
+      "surface_forms": [
+        "body"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "身体",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_9a37e8600f6214",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_doctor",
+      "language": "en",
+      "lemma": "doctor",
+      "surface_forms": [
+        "doctor"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "医生",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_980e991c885dc8",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_sick",
+      "language": "en",
+      "lemma": "sick",
+      "surface_forms": [
+        "sick"
+      ],
+      "reading": null,
+      "part_of_speech": "adjective",
+      "meaning": "生病的；不舒服的",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "source_candidate_id": "lex_en_f6ebbbde95e872",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_restaurant",
+      "language": "en",
+      "lemma": "restaurant",
+      "surface_forms": [
+        "restaurant"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "餐厅",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_aa05483d1a0937",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_table",
+      "language": "en",
+      "lemma": "table",
+      "surface_forms": [
+        "table"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "桌子；餐桌",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_4c05d18ad18f3e",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_food",
+      "language": "en",
+      "lemma": "food",
+      "surface_forms": [
+        "food"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "食物",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_458e403afc6c18",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_chicken",
+      "language": "en",
+      "lemma": "chicken",
+      "surface_forms": [
+        "chicken"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "鸡肉",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_42dea0bd5ee427",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_rice",
+      "language": "en",
+      "lemma": "rice",
+      "surface_forms": [
+        "rice"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "米饭",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_c172c7e50f8f83",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_soup",
+      "language": "en",
+      "lemma": "soup",
+      "surface_forms": [
+        "soup"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "汤",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_5e7b7757dac6ae",
+      "source_refs": [
+        "cefrj_1_6"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_order",
+      "language": "en",
+      "lemma": "order",
+      "surface_forms": [
+        "order"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "订单；点单",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_35f97e62c289f4",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_waiter",
+      "language": "en",
+      "lemma": "waiter",
+      "surface_forms": [
+        "waiter"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "男服务员",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_e1580a216581d6",
+      "source_refs": [
+        "cefrj_1_6"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    },
+    {
+      "id": "en_vocab_knife",
+      "language": "en",
+      "lemma": "knife",
+      "surface_forms": [
+        "knife"
+      ],
+      "reading": null,
+      "part_of_speech": "noun",
+      "meaning": "刀；餐刀",
+      "level": "A1",
+      "scenario_refs": [
+        "en_daily_restaurant_bill"
+      ],
+      "source_candidate_id": "lex_en_d190a2b50551a1",
+      "source_refs": [
+        "cefrj_1_6",
+        "ngsl_1_2"
+      ],
+      "level_basis": "CEFR-J Wordlist 1.6",
+      "level_confidence": 0.95,
+      "review_status": "approved"
+    }
+  ],
+  "pronunciation_points": [
+    {
+      "id": "en_pron_could_i_linking",
+      "language": "en",
+      "title": "Linking in 'Could I'",
+      "description": "In natural speech, 'Could I' often sounds connected.",
+      "level": "A1",
+      "examples": [
+        "Could I have an iced latte?",
+        "Could I have your passport?"
+      ],
+      "diagnostic_signal": "learner pauses strongly between could and I",
+      "feedback_template": "Try linking 'Could I' more smoothly."
+    },
+    {
+      "id": "en_pron_sentence_stress_request",
+      "language": "en",
+      "title": "Sentence stress in requests",
+      "description": "Important words like item names carry more stress.",
+      "level": "A1",
+      "examples": [
+        "Could I have an ICED LATTE?",
+        "Here is my PASSPORT."
+      ],
+      "diagnostic_signal": "flat stress across the whole sentence",
+      "feedback_template": "Put more stress on the important item word."
+    },
+    {
+      "id": "ja_pron_small_tsu",
+      "language": "ja",
+      "title": "Small っ pause",
+      "description": "Small っ creates a short stop before the next sound.",
+      "level": "N5",
+      "examples": [
+        "ちょっと待ってください。"
+      ],
+      "diagnostic_signal": "learner skips the short stop",
+      "feedback_template": "Hold a tiny pause at small っ."
+    },
+    {
+      "id": "ja_pron_long_vowel",
+      "language": "ja",
+      "title": "Long vowels",
+      "description": "Long vowels should be held slightly longer.",
+      "level": "N5",
+      "examples": [
+        "ラーメン",
+        "メニュー"
+      ],
+      "diagnostic_signal": "learner shortens long vowel",
+      "feedback_template": "Hold the long vowel a little longer."
+    }
+  ],
+  "practice_activities": [
+    {
+      "id": "en_coffee_gist_01",
+      "task_id": "en_coffee_order_iced_latte",
+      "type": "listen_for_gist",
+      "prompt": "What does the customer want?",
+      "input_refs": [
+        "en_coffee_order_dialogue_01"
+      ],
+      "expected_output": "An iced latte without sugar.",
+      "evaluation_rubric": [
+        "understands drink",
+        "understands no sugar option"
+      ]
+    },
+    {
+      "id": "en_coffee_roleplay_01",
+      "task_id": "en_coffee_order_iced_latte",
+      "type": "roleplay",
+      "prompt": "Order an iced latte without sugar.",
+      "input_refs": [
+        "en_could_i_have",
+        "en_without_noun"
+      ],
+      "expected_output": "Could I have an iced latte without sugar, please?",
+      "evaluation_rubric": [
+        "uses polite request",
+        "mentions iced latte",
+        "mentions without sugar"
+      ]
+    },
+    {
+      "id": "en_hotel_substitution_01",
+      "task_id": "en_hotel_checkin_booking",
+      "type": "substitution",
+      "prompt": "Use 'Here is...' with different documents.",
+      "input_refs": [
+        "en_here_is"
+      ],
+      "expected_output": "Here is my passport.",
+      "evaluation_rubric": [
+        "uses Here is",
+        "uses document noun"
+      ]
+    },
+    {
+      "id": "en_hotel_roleplay_01",
+      "task_id": "en_hotel_checkin_booking",
+      "type": "roleplay",
+      "prompt": "Check in at a hotel with a reservation.",
+      "input_refs": [
+        "en_i_have_a_reservation",
+        "en_here_is"
+      ],
+      "expected_output": "Hi, I have a reservation. My name is Lin. Here is my passport.",
+      "evaluation_rubric": [
+        "states reservation",
+        "gives name",
+        "responds to passport request"
+      ]
+    },
+    {
+      "id": "ja_convenience_shadowing_01",
+      "task_id": "ja_convenience_heat_bento",
+      "type": "shadowing",
+      "prompt": "Repeat the key request lines.",
+      "input_refs": [
+        "ja_convenience_heat_bento_dialogue_01"
+      ],
+      "expected_output": "これをください。はい、温めてください。袋はいりません。",
+      "evaluation_rubric": [
+        "keeps polite ending",
+        "uses clear を",
+        "keeps sentence rhythm"
+      ]
+    },
+    {
+      "id": "ja_convenience_roleplay_01",
+      "task_id": "ja_convenience_heat_bento",
+      "type": "roleplay",
+      "prompt": "Buy a bento, ask for heating, and decline a bag.",
+      "input_refs": [
+        "ja_kore_o_kudasai",
+        "ja_te_kudasai",
+        "ja_wa_irimasen"
+      ],
+      "expected_output": "これをください。温めてください。袋はいりません。",
+      "evaluation_rubric": [
+        "requests item",
+        "asks for heating",
+        "declines bag"
+      ]
+    },
+    {
+      "id": "ja_restaurant_substitution_01",
+      "task_id": "ja_restaurant_order_ramen",
+      "type": "substitution",
+      "prompt": "Use をお願いします to order different items.",
+      "input_refs": [
+        "ja_item_o_onegaishimasu"
+      ],
+      "expected_output": "ラーメンをお願いします。",
+      "evaluation_rubric": [
+        "uses を",
+        "uses お願いします"
+      ]
+    },
+    {
+      "id": "ja_restaurant_roleplay_01",
+      "task_id": "ja_restaurant_order_ramen",
+      "type": "roleplay",
+      "prompt": "Ask for a menu, order ramen, and ask for water.",
+      "input_refs": [
+        "ja_menu_o_kudasai",
+        "ja_item_o_onegaishimasu",
+        "ja_te_mo_ii_desu_ka"
+      ],
+      "expected_output": "メニューをください。ラーメンをお願いします。水をもらってもいいですか。",
+      "evaluation_rubric": [
+        "asks for menu",
+        "orders ramen",
+        "asks for water politely"
+      ]
+    },
+    {
+      "id": "en_station_gist_01",
+      "task_id": "en_station_ask_platform",
+      "type": "listen_for_gist",
+      "prompt": "Which platform does the traveler need?",
+      "input_refs": [
+        "en_station_ask_platform_dialogue_01"
+      ],
+      "expected_output": "Platform 4.",
+      "evaluation_rubric": [
+        "understands platform number",
+        "understands direction context"
+      ]
+    },
+    {
+      "id": "en_station_roleplay_01",
+      "task_id": "en_station_ask_platform",
+      "type": "roleplay",
+      "prompt": "Ask station staff where platform 4 is and how to get there.",
+      "input_refs": [
+        "en_where_is",
+        "en_how_do_i_get_to"
+      ],
+      "expected_output": "Where is platform 4? How do I get to platform 4?",
+      "evaluation_rubric": [
+        "asks location",
+        "asks route",
+        "keeps question word order"
+      ]
+    },
+    {
+      "id": "en_pharmacy_substitution_01",
+      "task_id": "en_pharmacy_buy_cold_medicine",
+      "type": "substitution",
+      "prompt": "Use 'Do you have...' with different pharmacy items.",
+      "input_refs": [
+        "en_do_you_have",
+        "en_without_noun"
+      ],
+      "expected_output": "Do you have medicine without sugar?",
+      "evaluation_rubric": [
+        "uses Do you have",
+        "adds an option with without"
+      ]
+    },
+    {
+      "id": "en_pharmacy_roleplay_01",
+      "task_id": "en_pharmacy_buy_cold_medicine",
+      "type": "roleplay",
+      "prompt": "Tell the pharmacist you need cold medicine without sugar.",
+      "input_refs": [
+        "en_i_need",
+        "en_do_you_have",
+        "en_without_noun"
+      ],
+      "expected_output": "I need something for a cold. Do you have medicine without sugar?",
+      "evaluation_rubric": [
+        "states need",
+        "asks availability",
+        "uses without sugar"
+      ]
+    },
+    {
+      "id": "en_restaurant_bill_substitution_01",
+      "task_id": "en_restaurant_order_and_bill",
+      "type": "substitution",
+      "prompt": "Use 'Could I have...' and 'Could I get...' in restaurant requests.",
+      "input_refs": [
+        "en_could_i_have",
+        "en_could_i_get_the_bill"
+      ],
+      "expected_output": "Could I have the chicken soup? Could I get the bill, please?",
+      "evaluation_rubric": [
+        "uses polite request",
+        "uses bill request naturally"
+      ]
+    },
+    {
+      "id": "en_restaurant_bill_roleplay_01",
+      "task_id": "en_restaurant_order_and_bill",
+      "type": "roleplay",
+      "prompt": "Order one item, say that is all, and ask for the bill.",
+      "input_refs": [
+        "en_could_i_have",
+        "en_that_is_all",
+        "en_could_i_get_the_bill"
+      ],
+      "expected_output": "Could I have the chicken soup? That's all for now. Could I get the bill, please?",
+      "evaluation_rubric": [
+        "orders one item",
+        "closes order",
+        "asks for bill"
+      ]
+    },
+    {
+      "id": "ja_station_shadowing_01",
+      "task_id": "ja_station_ask_platform",
+      "type": "shadowing",
+      "prompt": "Repeat the station question and destination line.",
+      "input_refs": [
+        "ja_station_ask_platform_dialogue_01"
+      ],
+      "expected_output": "3番線はどこですか。新宿まで行きます。",
+      "evaluation_rubric": [
+        "keeps は after place",
+        "keeps まで before 行きます"
+      ]
+    },
+    {
+      "id": "ja_station_roleplay_01",
+      "task_id": "ja_station_ask_platform",
+      "type": "roleplay",
+      "prompt": "Ask where platform 3 is and say you are going to Shinjuku.",
+      "input_refs": [
+        "ja_doko_desu_ka",
+        "ja_made_ikimasu"
+      ],
+      "expected_output": "3番線はどこですか。新宿まで行きます。",
+      "evaluation_rubric": [
+        "asks location",
+        "states destination",
+        "uses polite form"
+      ]
+    },
+    {
+      "id": "ja_hotel_substitution_01",
+      "task_id": "ja_hotel_checkin_booking",
+      "type": "substitution",
+      "prompt": "Use reservation and name lines with different names.",
+      "input_refs": [
+        "ja_yoyaku_shite_imasu",
+        "ja_namae_wa"
+      ],
+      "expected_output": "予約しています。名前はリンです。",
+      "evaluation_rubric": [
+        "uses ています",
+        "uses は for name topic"
+      ]
+    },
+    {
+      "id": "ja_hotel_roleplay_01",
+      "task_id": "ja_hotel_checkin_booking",
+      "type": "roleplay",
+      "prompt": "Check in at a hotel with a reservation.",
+      "input_refs": [
+        "ja_yoyaku_shite_imasu",
+        "ja_namae_wa",
+        "ja_kore_desu"
+      ],
+      "expected_output": "予約しています。名前はリンです。これです。",
+      "evaluation_rubric": [
+        "states reservation",
+        "gives name",
+        "shows document"
+      ]
+    },
+    {
+      "id": "ja_cafe_shadowing_01",
+      "task_id": "ja_cafe_order_takeout",
+      "type": "shadowing",
+      "prompt": "Repeat the cafe order lines.",
+      "input_refs": [
+        "ja_cafe_order_takeout_dialogue_01"
+      ],
+      "expected_output": "コーヒーをお願いします。ミルクはいりません。持ち帰りでお願いします。",
+      "evaluation_rubric": [
+        "uses をお願いします",
+        "declines with はいりません",
+        "chooses takeout with で"
+      ]
+    },
+    {
+      "id": "ja_cafe_roleplay_01",
+      "task_id": "ja_cafe_order_takeout",
+      "type": "roleplay",
+      "prompt": "Order coffee to go and say you do not need milk.",
+      "input_refs": [
+        "ja_item_o_onegaishimasu",
+        "ja_wa_irimasen",
+        "ja_mochikaeri_de_onegaishimasu"
+      ],
+      "expected_output": "コーヒーをお願いします。ミルクはいりません。持ち帰りでお願いします。",
+      "evaluation_rubric": [
+        "orders coffee",
+        "declines milk",
+        "chooses takeout"
+      ]
+    },
+    {
+      "id": "en_coffee_oat_milk_substitution_01",
+      "task_id": "en_coffee_order_oat_milk_to_go",
+      "type": "substitution",
+      "prompt": "Change the milk and takeaway option in a coffee order.",
+      "input_refs": [
+        "en_do_you_have",
+        "en_could_i_have",
+        "en_to_go"
+      ],
+      "expected_output": "Do you have oat milk? Could I have a latte with oat milk? To go, please.",
+      "evaluation_rubric": [
+        "asks availability",
+        "orders politely",
+        "chooses takeaway"
+      ]
+    },
+    {
+      "id": "en_coffee_oat_milk_roleplay_01",
+      "task_id": "en_coffee_order_oat_milk_to_go",
+      "type": "roleplay",
+      "prompt": "Order a latte with oat milk to go and no sugar.",
+      "input_refs": [
+        "en_do_you_have",
+        "en_could_i_have",
+        "en_to_go",
+        "en_without_noun"
+      ],
+      "expected_output": "Do you have oat milk? Could I have a latte with oat milk, without sugar? To go, please.",
+      "evaluation_rubric": [
+        "asks about oat milk",
+        "uses Could I have",
+        "adds without sugar",
+        "chooses to go"
+      ]
+    },
+    {
+      "id": "en_station_ticket_gist_01",
+      "task_id": "en_station_buy_one_way_ticket",
+      "type": "listen_for_gist",
+      "prompt": "What ticket does the traveler want?",
+      "input_refs": [
+        "en_station_buy_one_way_ticket_dialogue_01"
+      ],
+      "expected_output": "A one-way ticket to Central Station.",
+      "evaluation_rubric": [
+        "understands one-way ticket",
+        "understands destination"
+      ]
+    },
+    {
+      "id": "en_station_ticket_roleplay_01",
+      "task_id": "en_station_buy_one_way_ticket",
+      "type": "roleplay",
+      "prompt": "Buy a one-way ticket and ask where the platform is.",
+      "input_refs": [
+        "en_could_i_have",
+        "en_one_way_ticket",
+        "en_where_is"
+      ],
+      "expected_output": "Could I have a one-way ticket to Central Station? Where is platform 2?",
+      "evaluation_rubric": [
+        "requests ticket politely",
+        "states destination",
+        "asks platform location"
+      ]
+    },
+    {
+      "id": "ja_convenience_chopsticks_shadowing_01",
+      "task_id": "ja_convenience_onigiri_chopsticks",
+      "type": "shadowing",
+      "prompt": "Repeat the item request, bag decline, and chopsticks request.",
+      "input_refs": [
+        "ja_convenience_onigiri_chopsticks_dialogue_01"
+      ],
+      "expected_output": "これをください。袋はいりません。箸をください。",
+      "evaluation_rubric": [
+        "uses をください",
+        "declines with はいりません",
+        "keeps short polite rhythm"
+      ]
+    },
+    {
+      "id": "ja_convenience_chopsticks_roleplay_01",
+      "task_id": "ja_convenience_onigiri_chopsticks",
+      "type": "roleplay",
+      "prompt": "Buy onigiri, decline a bag, and ask for chopsticks.",
+      "input_refs": [
+        "ja_kore_o_kudasai",
+        "ja_hashi_o_kudasai",
+        "ja_wa_irimasen"
+      ],
+      "expected_output": "これをください。袋はいりません。箸をください。",
+      "evaluation_rubric": [
+        "requests item",
+        "declines bag",
+        "asks for chopsticks"
+      ]
+    },
+    {
+      "id": "ja_cafe_size_substitution_01",
+      "task_id": "ja_cafe_order_small_for_here",
+      "type": "substitution",
+      "prompt": "Use でお願いします to choose size and dine-in/takeout options.",
+      "input_refs": [
+        "ja_option_de_onegaishimasu"
+      ],
+      "expected_output": "小さいサイズでお願いします。店内でお願いします。",
+      "evaluation_rubric": [
+        "chooses size with で",
+        "chooses service option with で"
+      ]
+    },
+    {
+      "id": "ja_cafe_size_roleplay_01",
+      "task_id": "ja_cafe_order_small_for_here",
+      "type": "roleplay",
+      "prompt": "Order a small coffee for here.",
+      "input_refs": [
+        "ja_item_o_onegaishimasu",
+        "ja_option_de_onegaishimasu"
+      ],
+      "expected_output": "コーヒーをお願いします。小さいサイズでお願いします。店内でお願いします。",
+      "evaluation_rubric": [
+        "orders coffee",
+        "chooses small size",
+        "chooses for here"
+      ]
+    }
+  ],
+  "re_encounter_links": [
+    {
+      "id": "reen_en_could_i_have_service_loop",
+      "expression_id": "en_could_i_have",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "Learner first uses it as a customer, then hears or uses it again in hotel, station, pharmacy, and restaurant service."
+    },
+    {
+      "id": "reen_en_without_option_loop",
+      "expression_id": "en_without_noun",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_daily_pharmacy_medicine"
+      ],
+      "note": "The option-change pattern moves from food/drink into a pharmacy request."
+    },
+    {
+      "id": "reen_en_do_you_have_availability_loop",
+      "expression_id": "en_do_you_have",
+      "source_scenario_id": "en_daily_pharmacy_medicine",
+      "future_scenario_ids": [
+        "en_daily_coffee_shop"
+      ],
+      "note": "Availability questions move from medicine to cafe options like oat milk."
+    },
+    {
+      "id": "reen_ja_o_kudasai_food_loop",
+      "expression_id": "ja_kore_o_kudasai",
+      "source_scenario_id": "ja_travel_convenience_store",
+      "future_scenario_ids": [
+        "ja_daily_restaurant_ordering"
+      ],
+      "note": "The をください pattern reappears when asking for a menu or water."
+    },
+    {
+      "id": "reen_ja_te_form_request_loop",
+      "expression_id": "ja_te_kudasai",
+      "source_scenario_id": "ja_travel_convenience_store",
+      "future_scenario_ids": [
+        "ja_daily_restaurant_ordering"
+      ],
+      "note": "The learner later expands from requesting actions to asking permission with てもいいですか."
+    },
+    {
+      "id": "reen_ja_onegaishimasu_order_loop",
+      "expression_id": "ja_item_o_onegaishimasu",
+      "source_scenario_id": "ja_daily_restaurant_ordering",
+      "future_scenario_ids": [
+        "ja_daily_cafe_order"
+      ],
+      "note": "The ordering pattern reappears when ordering coffee."
+    },
+    {
+      "id": "reen_ja_irimasen_decline_loop",
+      "expression_id": "ja_wa_irimasen",
+      "source_scenario_id": "ja_travel_convenience_store",
+      "future_scenario_ids": [
+        "ja_daily_cafe_order"
+      ],
+      "note": "Declining a bag becomes declining milk in a cafe."
+    },
+    {
+      "id": "reen_en_id_like_service_loop",
+      "expression_id": "en_id_like_item",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "The learner reuses one polite request frame across five service settings."
+    },
+    {
+      "id": "reen_en_how_much_price_loop",
+      "expression_id": "en_how_much_is_item",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "Price questions recur with drinks, tickets, medicine, and food."
+    },
+    {
+      "id": "reen_en_pay_by_card_loop",
+      "expression_id": "en_can_i_pay_by_card",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_travel_hotel_checkin",
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "Payment language transfers across all service scenarios."
+    },
+    {
+      "id": "reen_en_excuse_me_loop",
+      "expression_id": "en_excuse_me_attention",
+      "source_scenario_id": "en_travel_station_directions",
+      "future_scenario_ids": [
+        "en_travel_hotel_checkin",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "The attention opener recurs before asking different staff members for help."
+    },
+    {
+      "id": "reen_en_what_time_loop",
+      "expression_id": "en_what_time_is_event",
+      "source_scenario_id": "en_travel_hotel_checkin",
+      "future_scenario_ids": [
+        "en_travel_station_directions"
+      ],
+      "note": "Schedule questions transfer from breakfast and checkout to train times."
+    },
+    {
+      "id": "reen_en_is_there_loop",
+      "expression_id": "en_is_there_place",
+      "source_scenario_id": "en_travel_hotel_checkin",
+      "future_scenario_ids": [
+        "en_travel_station_directions",
+        "en_daily_pharmacy_medicine",
+        "en_daily_restaurant_bill"
+      ],
+      "note": "Existence questions recur for facilities, nearby services, and seating."
+    },
+    {
+      "id": "reen_en_for_here_loop",
+      "expression_id": "en_for_here_or_to_go",
+      "source_scenario_id": "en_daily_coffee_shop",
+      "future_scenario_ids": [
+        "en_daily_restaurant_bill"
+      ],
+      "note": "The dine-in/takeout distinction reappears in another food-service setting."
+    },
+    {
+      "id": "reen_en_turn_direction_loop",
+      "expression_id": "en_turn_direction",
+      "source_scenario_id": "en_travel_station_directions",
+      "future_scenario_ids": [
+        "en_travel_hotel_checkin"
+      ],
+      "note": "Direction language moves from station navigation to finding a hotel room."
+    }
+  ]
+}

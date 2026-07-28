@@ -1,0 +1,2861 @@
+{
+  "version": "content-promotion-queue-v1",
+  "generated_at": "2026-07-15T03:07:02.980Z",
+  "language": "en",
+  "level": "A1",
+  "source_versions": {
+    "lexicon": "language-corpus-v1",
+    "expressions": "language-corpus-v1",
+    "seed": "seed-content-v1"
+  },
+  "scenarios": [
+    {
+      "scenario_id": "en_daily_coffee_shop",
+      "vocabulary": [
+        {
+          "candidate_id": "lex_en_e21e303401c140",
+          "score": 344,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "water",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_69024bbc0f1c7e",
+          "score": 343,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "small",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0d94fcbdeb10bd",
+          "score": 341,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "large",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_102abf24ea606a",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "coffee",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13f0cdae62a5a6",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "price",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_106beaa7cac120",
+          "score": 335,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "drink",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_5a709aae09c2bb",
+          "score": 335,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "drink",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_211d02a75d29ba",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "hot",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e7d35a8f0abd9d",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "tea",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b746c96faaa251",
+          "score": 333,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "card",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_37bdf6f8b764b9",
+          "score": 331,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "ice",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_39dd81ca76be62",
+          "score": 331,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "cup",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e9194bb7177230",
+          "score": 331,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "milk",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_913228dc8d9a35",
+          "score": 316,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "sugar",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_seed_709d9003df0b65",
+          "score": 120,
+          "reasons": [
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "latte",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "project_seed_v1"
+          ]
+        },
+        {
+          "candidate_id": "lex_seed_78828fe56f95f1",
+          "score": 120,
+          "reasons": [
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "oat milk",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "project_seed_v1"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_021ac96d8db06d",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "thing",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0414d8d4c678c4",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "think",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_041da6f83a5ec1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "from",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0724f2befb751c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "this",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0ab8bafd5564ed",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "some",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0c21f0fdb3ca50",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "much",
+          "part_of_speech": "pronoun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13df6dbedf210c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "may",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_1589b3f2938a71",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "will",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_15cfbc6f9e1abc",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "after",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "candidate_id": "expr_en_7e839eca9b58b1",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like …",
+          "function": "polite_request",
+          "corpus_count": 542,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_c9138435339c0e",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like to …",
+          "function": "polite_request",
+          "corpus_count": 415,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_e8fe3481929e9f",
+          "score": 280,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "can i …",
+          "function": "polite_request",
+          "corpus_count": 400,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5825527 (CK) & #11724537 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_0da6858efab4ef",
+          "score": 265,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have …",
+          "function": "ask_availability",
+          "corpus_count": 521,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1449759 (CK) & #197669 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_9eeeb4711f1b37",
+          "score": 265,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how much …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 263,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2418 (brauliobezerra) & #5332 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_9b306abadfd8b0",
+          "score": 262,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have a …",
+          "function": "ask_availability",
+          "corpus_count": 178,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #69236 (CK) & #231870 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_a954ba33e9fa5a",
+          "score": 261,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have any …",
+          "function": "ask_availability",
+          "corpus_count": 157,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269835 (Vortarulo) & #9979566 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_6b48e2353225ed",
+          "score": 140,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "may i …",
+          "function": "polite_request",
+          "corpus_count": 485,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2250451 (CK) & #2242416 (wool)"
+        },
+        {
+          "candidate_id": "expr_en_66859fdffdaf6a",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "is there …",
+          "function": "ask_availability",
+          "corpus_count": 398,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2248502 (CK) & #3496706 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_09f62e397cdf1a",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "how many …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 315,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5369061 (mailohilohi) & #8985120 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_843c34602e2e6a",
+          "score": 129,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "is there a …",
+          "function": "ask_availability",
+          "corpus_count": 116,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #456055 (lukaszpp) & #148529 (tommy__san)"
+        },
+        {
+          "candidate_id": "expr_en_0bec7ad99b7725",
+          "score": 125,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i want to …",
+          "function": "need_or_preference",
+          "corpus_count": 712,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1977717 (Spamster) & #3335159 (KK_kaku_)"
+        },
+        {
+          "candidate_id": "expr_en_bd268b1613cd5a",
+          "score": 125,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i need …",
+          "function": "need_or_preference",
+          "corpus_count": 305,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2235728 (CK) & #2568162 (OrangeTart)"
+        },
+        {
+          "candidate_id": "expr_en_d65616d513f036",
+          "score": 125,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i don't like …",
+          "function": "need_or_preference",
+          "corpus_count": 281,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261041 (CK) & #153187 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_e85892639c529d",
+          "score": 125,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i like …",
+          "function": "need_or_preference",
+          "corpus_count": 525,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1520245 (ABChessel) & #8532678 (small_snow)"
+        }
+      ]
+    },
+    {
+      "scenario_id": "en_travel_hotel_checkin",
+      "vocabulary": [
+        {
+          "candidate_id": "lex_en_7313a134c38c14",
+          "score": 347,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "room",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_89c8a11edc05cc",
+          "score": 345,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "night",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_975be72878140c",
+          "score": 343,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "hotel",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b8d06b894b512d",
+          "score": 342,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "key",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_bc8cd5bce31f70",
+          "score": 342,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "name",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_f49229f89e2ae9",
+          "score": 342,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "key",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e571b85cbf86b9",
+          "score": 340,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "number",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_922bc9b62499c2",
+          "score": 338,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "floor",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c3dec28d84cccc",
+          "score": 338,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "door",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_2db0c2415e05be",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "bed",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c3012adde42f23",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "help",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b746c96faaa251",
+          "score": 332,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "card",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_06c2cfee66af5b",
+          "score": 328,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "bag",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_605f489b395a1b",
+          "score": 328,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "breakfast",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_18bc3c00452fbe",
+          "score": 307,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "toilet",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_seed_878e2e36a64ad3",
+          "score": 120,
+          "reasons": [
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "reservation",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "project_seed_v1"
+          ]
+        },
+        {
+          "candidate_id": "lex_seed_d3007fc3344996",
+          "score": 120,
+          "reasons": [
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "passport",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "project_seed_v1"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_021ac96d8db06d",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "thing",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0414d8d4c678c4",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "think",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_041da6f83a5ec1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "from",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0724f2befb751c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "this",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0ab8bafd5564ed",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "some",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0c21f0fdb3ca50",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "much",
+          "part_of_speech": "pronoun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13df6dbedf210c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "may",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_1589b3f2938a71",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "will",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "candidate_id": "expr_en_7e839eca9b58b1",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like …",
+          "function": "polite_request",
+          "corpus_count": 542,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_c9138435339c0e",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like to …",
+          "function": "polite_request",
+          "corpus_count": 415,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_fb957452299367",
+          "score": 276,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "where is …",
+          "function": "ask_location_or_method",
+          "corpus_count": 154,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #35029 (CK) & #197840 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_66859fdffdaf6a",
+          "score": 270,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there …",
+          "function": "ask_availability",
+          "corpus_count": 398,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2248502 (CK) & #3496706 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_843c34602e2e6a",
+          "score": 264,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there a …",
+          "function": "ask_availability",
+          "corpus_count": 116,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #456055 (lukaszpp) & #148529 (tommy__san)"
+        },
+        {
+          "candidate_id": "expr_en_b10c0236c8d084",
+          "score": 174,
+          "reasons": [
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "what time …",
+          "function": "conversation_frame",
+          "corpus_count": 243,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #428402 (laofmoonster) & #5059 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_d31da77a819874",
+          "score": 165,
+          "reasons": [
+            "scenario_marker"
+          ],
+          "decision": "already_curated",
+          "text": "excuse me …",
+          "function": "apology_or_attention",
+          "corpus_count": 127,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #433504 (CK) & #149577 (mookeee)"
+        },
+        {
+          "candidate_id": "expr_en_6b48e2353225ed",
+          "score": 140,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "may i …",
+          "function": "polite_request",
+          "corpus_count": 485,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2250451 (CK) & #2242416 (wool)"
+        },
+        {
+          "candidate_id": "expr_en_e8fe3481929e9f",
+          "score": 140,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "can i …",
+          "function": "polite_request",
+          "corpus_count": 400,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5825527 (CK) & #11724537 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_449d3641460c8f",
+          "score": 131,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where did …",
+          "function": "ask_location_or_method",
+          "corpus_count": 153,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #292031 (CK) & #1866529 (Unaden)"
+        },
+        {
+          "candidate_id": "expr_en_c7eeca3f102349",
+          "score": 131,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "how do …",
+          "function": "ask_location_or_method",
+          "corpus_count": 153,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1209944 (Scott) & #3360131 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_0da6858efab4ef",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "do you have …",
+          "function": "ask_availability",
+          "corpus_count": 521,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1449759 (CK) & #197669 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_14bda0be741c11",
+          "score": 129,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "how do you …",
+          "function": "ask_location_or_method",
+          "corpus_count": 124,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25724 (CK) & #10725058 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_25fe947bc58a87",
+          "score": 129,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where are …",
+          "function": "ask_location_or_method",
+          "corpus_count": 126,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3826551 (CK) & #764117 (arihato)"
+        },
+        {
+          "candidate_id": "expr_en_55e8d7413b4fd2",
+          "score": 128,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where did you …",
+          "function": "ask_location_or_method",
+          "corpus_count": 107,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1140034 (CK) & #979750 (bunbuku)"
+        }
+      ]
+    },
+    {
+      "scenario_id": "en_travel_station_directions",
+      "vocabulary": [
+        {
+          "candidate_id": "lex_en_8755a1ec62947c",
+          "score": 348,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "train",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_43c6c6244b0362",
+          "score": 343,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "right",
+          "part_of_speech": "adverb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_922c2c5881e5f3",
+          "score": 343,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "right",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b901fafdb23681",
+          "score": 343,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "line",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_53674fa64052bc",
+          "score": 341,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "time",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_fd0365cc2f135d",
+          "score": 341,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "station",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_2f611279e8c194",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "minute",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_be2ef028cbe5bf",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "ticket",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e571b85cbf86b9",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "number",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c3dec28d84cccc",
+          "score": 335,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "door",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13f0cdae62a5a6",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "price",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_3e0789628c4352",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "map",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c3012adde42f23",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "help",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_70e93f7d766a9d",
+          "score": 332,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "straight",
+          "part_of_speech": "adverb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b746c96faaa251",
+          "score": 330,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "card",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_seed_5687618875030b",
+          "score": 317,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "platform",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "project_seed_v1"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_115b2d66415c19",
+          "score": 212,
+          "reasons": [
+            "scenario_term",
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "left",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_18bc3c00452fbe",
+          "score": 120,
+          "reasons": [
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "toilet",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_021ac96d8db06d",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "thing",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0414d8d4c678c4",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "think",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_041da6f83a5ec1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "from",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0724f2befb751c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "this",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0ab8bafd5564ed",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "some",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0c21f0fdb3ca50",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "much",
+          "part_of_speech": "pronoun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13df6dbedf210c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "may",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "candidate_id": "expr_en_fb957452299367",
+          "score": 286,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "where is …",
+          "function": "ask_location_or_method",
+          "corpus_count": 154,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #35029 (CK) & #197840 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_c7eeca3f102349",
+          "score": 281,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how do …",
+          "function": "ask_location_or_method",
+          "corpus_count": 153,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1209944 (Scott) & #3360131 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_14bda0be741c11",
+          "score": 279,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how do you …",
+          "function": "ask_location_or_method",
+          "corpus_count": 124,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #25724 (CK) & #10725058 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_9eeeb4711f1b37",
+          "score": 270,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how much …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 263,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2418 (brauliobezerra) & #5332 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_b10c0236c8d084",
+          "score": 179,
+          "reasons": [
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "what time …",
+          "function": "conversation_frame",
+          "corpus_count": 243,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #428402 (laofmoonster) & #5059 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_d31da77a819874",
+          "score": 165,
+          "reasons": [
+            "scenario_marker"
+          ],
+          "decision": "already_curated",
+          "text": "excuse me …",
+          "function": "apology_or_attention",
+          "corpus_count": 127,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #433504 (CK) & #149577 (mookeee)"
+        },
+        {
+          "candidate_id": "expr_en_449d3641460c8f",
+          "score": 136,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where did …",
+          "function": "ask_location_or_method",
+          "corpus_count": 153,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #292031 (CK) & #1866529 (Unaden)"
+        },
+        {
+          "candidate_id": "expr_en_09f62e397cdf1a",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "how many …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 315,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5369061 (mailohilohi) & #8985120 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_25fe947bc58a87",
+          "score": 134,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where are …",
+          "function": "ask_location_or_method",
+          "corpus_count": 126,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #3826551 (CK) & #764117 (arihato)"
+        },
+        {
+          "candidate_id": "expr_en_55e8d7413b4fd2",
+          "score": 133,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "where did you …",
+          "function": "ask_location_or_method",
+          "corpus_count": 107,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1140034 (CK) & #979750 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_3f9c483867ceb2",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "did you …",
+          "function": "general_question",
+          "corpus_count": 607,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #9606050 (megamanenm) & #11257980 (sh5555)"
+        },
+        {
+          "candidate_id": "expr_en_66fa6e8cdde9ce",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "do you know …",
+          "function": "general_question",
+          "corpus_count": 331,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #69295 (CK) & #9550101 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_6a12ba4c12da9d",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "do you …",
+          "function": "general_question",
+          "corpus_count": 1994,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2245281 (CK) & #2562505 (OrangeTart)"
+        },
+        {
+          "candidate_id": "expr_en_6f5074e164308a",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "are you …",
+          "function": "general_question",
+          "corpus_count": 1492,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #4495350 (CK) & #8699659 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_b81feb739d2e06",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "is it …",
+          "function": "general_question",
+          "corpus_count": 400,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1308427 (CK) & #3488083 (arnab)"
+        }
+      ]
+    },
+    {
+      "scenario_id": "en_daily_pharmacy_medicine",
+      "vocabulary": [
+        {
+          "candidate_id": "lex_en_7f65b37ebd4119",
+          "score": 340,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "day",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_aaf596ee0a8b75",
+          "score": 338,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "morning",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_95644ebd04bd88",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "cold",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_a1c1f5b9d40a47",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "cold",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e21e303401c140",
+          "score": 336,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "water",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_9f29928d25ab2b",
+          "score": 335,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "evening",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_9a37e8600f6214",
+          "score": 334,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "body",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_643873e7cf64c7",
+          "score": 333,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "medicine",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13f0cdae62a5a6",
+          "score": 332,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "price",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c3012adde42f23",
+          "score": 332,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "help",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_980e991c885dc8",
+          "score": 330,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "doctor",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b746c96faaa251",
+          "score": 328,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "card",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_d92360acf12e95",
+          "score": 320,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "cream",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_f6ebbbde95e872",
+          "score": 319,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "sick",
+          "part_of_speech": "adjective",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_6d0b1e379e9a29",
+          "score": 317,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "headache",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_397b2e1810c692",
+          "score": 316,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "fever",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_021ac96d8db06d",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "thing",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0414d8d4c678c4",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "think",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_041da6f83a5ec1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "from",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0724f2befb751c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "this",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0ab8bafd5564ed",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "some",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0c21f0fdb3ca50",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "much",
+          "part_of_speech": "pronoun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13df6dbedf210c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "may",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_1589b3f2938a71",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "will",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_15cfbc6f9e1abc",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "after",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "candidate_id": "expr_en_0da6858efab4ef",
+          "score": 285,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have …",
+          "function": "ask_availability",
+          "corpus_count": 521,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1449759 (CK) & #197669 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_9b306abadfd8b0",
+          "score": 282,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have a …",
+          "function": "ask_availability",
+          "corpus_count": 178,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #69236 (CK) & #231870 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_a954ba33e9fa5a",
+          "score": 281,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "do you have any …",
+          "function": "ask_availability",
+          "corpus_count": 157,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #269835 (Vortarulo) & #9979566 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_bd268b1613cd5a",
+          "score": 280,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i need …",
+          "function": "need_or_preference",
+          "corpus_count": 305,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2235728 (CK) & #2568162 (OrangeTart)"
+        },
+        {
+          "candidate_id": "expr_en_5f4e81c82b9d77",
+          "score": 276,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i need to …",
+          "function": "need_or_preference",
+          "corpus_count": 155,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2141961 (Dreamk33) & #2095014 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_66859fdffdaf6a",
+          "score": 275,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there …",
+          "function": "ask_availability",
+          "corpus_count": 398,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2248502 (CK) & #3496706 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_843c34602e2e6a",
+          "score": 269,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there a …",
+          "function": "ask_availability",
+          "corpus_count": 116,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #456055 (lukaszpp) & #148529 (tommy__san)"
+        },
+        {
+          "candidate_id": "expr_en_9eeeb4711f1b37",
+          "score": 170,
+          "reasons": [
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how much …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 263,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2418 (brauliobezerra) & #5332 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_6b48e2353225ed",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "may i …",
+          "function": "polite_request",
+          "corpus_count": 485,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2250451 (CK) & #2242416 (wool)"
+        },
+        {
+          "candidate_id": "expr_en_7e839eca9b58b1",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i'd like …",
+          "function": "polite_request",
+          "corpus_count": 542,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_c9138435339c0e",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i'd like to …",
+          "function": "polite_request",
+          "corpus_count": 415,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_e8fe3481929e9f",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "can i …",
+          "function": "polite_request",
+          "corpus_count": 400,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5825527 (CK) & #11724537 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_0bec7ad99b7725",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i want to …",
+          "function": "need_or_preference",
+          "corpus_count": 712,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1977717 (Spamster) & #3335159 (KK_kaku_)"
+        },
+        {
+          "candidate_id": "expr_en_d65616d513f036",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i don't like …",
+          "function": "need_or_preference",
+          "corpus_count": 281,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261041 (CK) & #153187 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_e85892639c529d",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i like …",
+          "function": "need_or_preference",
+          "corpus_count": 525,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1520245 (ABChessel) & #8532678 (small_snow)"
+        }
+      ]
+    },
+    {
+      "scenario_id": "en_daily_restaurant_bill",
+      "vocabulary": [
+        {
+          "candidate_id": "lex_en_4c05d18ad18f3e",
+          "score": 345,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "table",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_458e403afc6c18",
+          "score": 344,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "food",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_aa05483d1a0937",
+          "score": 341,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "restaurant",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_35f97e62c289f4",
+          "score": 340,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "order",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_106beaa7cac120",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "drink",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_5a709aae09c2bb",
+          "score": 337,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "drink",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e21e303401c140",
+          "score": 336,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "water",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13f0cdae62a5a6",
+          "score": 335,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "price",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_b746c96faaa251",
+          "score": 331,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "card",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_42dea0bd5ee427",
+          "score": 323,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "chicken",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_c172c7e50f8f83",
+          "score": 319,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "rice",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_5e7b7757dac6ae",
+          "score": 314,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "soup",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_d190a2b50551a1",
+          "score": 314,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference",
+            "frequency_rank"
+          ],
+          "decision": "already_curated",
+          "lemma": "knife",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_e1580a216581d6",
+          "score": 311,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "waiter",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_18bc3c00452fbe",
+          "score": 306,
+          "reasons": [
+            "scenario_term",
+            "existing_scenario_reference"
+          ],
+          "decision": "already_curated",
+          "lemma": "toilet",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_021ac96d8db06d",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "thing",
+          "part_of_speech": "noun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0414d8d4c678c4",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "think",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_041da6f83a5ec1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "from",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0724f2befb751c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "this",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0ab8bafd5564ed",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "some",
+          "part_of_speech": "determiner",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_0c21f0fdb3ca50",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "much",
+          "part_of_speech": "pronoun",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_13df6dbedf210c",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "may",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_1589b3f2938a71",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "will",
+          "part_of_speech": "modal auxiliary",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_15cfbc6f9e1abc",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "after",
+          "part_of_speech": "preposition",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        },
+        {
+          "candidate_id": "lex_en_1995147be9e6d1",
+          "score": 30,
+          "reasons": [
+            "frequency_rank"
+          ],
+          "decision": "pending",
+          "lemma": "know",
+          "part_of_speech": "verb",
+          "source_refs": [
+            "cefrj_1_6",
+            "ngsl_1_2"
+          ]
+        }
+      ],
+      "expressions": [
+        {
+          "candidate_id": "expr_en_7e839eca9b58b1",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like …",
+          "function": "polite_request",
+          "corpus_count": 542,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_c9138435339c0e",
+          "score": 290,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "i'd like to …",
+          "function": "polite_request",
+          "corpus_count": 415,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #241063 (CK) & #173407 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_66859fdffdaf6a",
+          "score": 270,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there …",
+          "function": "ask_availability",
+          "corpus_count": 398,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2248502 (CK) & #3496706 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_e8fe3481929e9f",
+          "score": 270,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "can i …",
+          "function": "polite_request",
+          "corpus_count": 400,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #5825527 (CK) & #11724537 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_843c34602e2e6a",
+          "score": 264,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "is there a …",
+          "function": "ask_availability",
+          "corpus_count": 116,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #456055 (lukaszpp) & #148529 (tommy__san)"
+        },
+        {
+          "candidate_id": "expr_en_9eeeb4711f1b37",
+          "score": 260,
+          "reasons": [
+            "communication_function",
+            "scenario_marker"
+          ],
+          "decision": "pending",
+          "text": "how much …",
+          "function": "ask_quantity_or_price",
+          "corpus_count": 263,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2418 (brauliobezerra) & #5332 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_6b48e2353225ed",
+          "score": 140,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "may i …",
+          "function": "polite_request",
+          "corpus_count": 485,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2250451 (CK) & #2242416 (wool)"
+        },
+        {
+          "candidate_id": "expr_en_0bec7ad99b7725",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i want to …",
+          "function": "need_or_preference",
+          "corpus_count": 712,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1977717 (Spamster) & #3335159 (KK_kaku_)"
+        },
+        {
+          "candidate_id": "expr_en_bd268b1613cd5a",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i need …",
+          "function": "need_or_preference",
+          "corpus_count": 305,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2235728 (CK) & #2568162 (OrangeTart)"
+        },
+        {
+          "candidate_id": "expr_en_d65616d513f036",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i don't like …",
+          "function": "need_or_preference",
+          "corpus_count": 281,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #261041 (CK) & #153187 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_e85892639c529d",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i like …",
+          "function": "need_or_preference",
+          "corpus_count": 525,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1520245 (ABChessel) & #8532678 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_eb3363f944f9c2",
+          "score": 135,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i want …",
+          "function": "need_or_preference",
+          "corpus_count": 965,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1148324 (cntrational) & #3488059 (arnab)"
+        },
+        {
+          "candidate_id": "expr_en_5f4e81c82b9d77",
+          "score": 131,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "i need to …",
+          "function": "need_or_preference",
+          "corpus_count": 155,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #2141961 (Dreamk33) & #2095014 (bunbuku)"
+        },
+        {
+          "candidate_id": "expr_en_0da6858efab4ef",
+          "score": 130,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "do you have …",
+          "function": "ask_availability",
+          "corpus_count": 521,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #1449759 (CK) & #197669 (small_snow)"
+        },
+        {
+          "candidate_id": "expr_en_9b306abadfd8b0",
+          "score": 127,
+          "reasons": [
+            "communication_function"
+          ],
+          "decision": "pending",
+          "text": "do you have a …",
+          "function": "ask_availability",
+          "corpus_count": 178,
+          "attribution": "CC-BY 2.0 (France) Attribution: tatoeba.org #69236 (CK) & #231870 (bunbuku)"
+        }
+      ]
+    }
+  ]
+}

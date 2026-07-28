@@ -1,0 +1,41 @@
+{
+  "version": "scenario-promotion-rules-v1",
+  "language": "en",
+  "level": "A1",
+  "candidate_limits": {
+    "vocabulary": 25,
+    "expressions": 15
+  },
+  "scenarios": [
+    {
+      "scenario_id": "en_daily_coffee_shop",
+      "vocabulary_terms": ["coffee", "tea", "milk", "water", "ice", "cup", "small", "large", "hot", "drink", "card", "price", "sugar"],
+      "expression_functions": ["polite_request", "ask_availability", "ask_quantity_or_price", "need_or_preference"],
+      "expression_markers": ["i'd like", "could i", "can i", "how much", "do you have"]
+    },
+    {
+      "scenario_id": "en_travel_hotel_checkin",
+      "vocabulary_terms": ["hotel", "room", "key", "night", "breakfast", "floor", "name", "bed", "door", "number", "bag", "card", "help", "toilet"],
+      "expression_functions": ["polite_request", "ask_location_or_method", "ask_availability", "general_question"],
+      "expression_markers": ["i'd like", "where is", "is there", "what time", "excuse me"]
+    },
+    {
+      "scenario_id": "en_travel_station_directions",
+      "vocabulary_terms": ["train", "ticket", "station", "platform", "map", "line", "left", "right", "straight", "time", "minute", "door", "number", "card", "price", "help"],
+      "expression_functions": ["ask_location_or_method", "ask_quantity_or_price", "general_question", "polite_request"],
+      "expression_markers": ["where is", "how do", "what time", "how much", "excuse me"]
+    },
+    {
+      "scenario_id": "en_daily_pharmacy_medicine",
+      "vocabulary_terms": ["medicine", "pharmacy", "pain", "headache", "fever", "cold", "cough", "cream", "morning", "evening", "day", "water", "body", "doctor", "sick", "card", "price", "help"],
+      "expression_functions": ["ask_availability", "polite_request", "need_or_preference", "general_question"],
+      "expression_markers": ["i need", "do you have", "could i", "is there", "how much"]
+    },
+    {
+      "scenario_id": "en_daily_restaurant_bill",
+      "vocabulary_terms": ["restaurant", "table", "menu", "food", "chicken", "rice", "soup", "drink", "order", "waiter", "knife", "water", "card", "price", "toilet", "bill"],
+      "expression_functions": ["polite_request", "need_or_preference", "ask_availability", "ask_quantity_or_price"],
+      "expression_markers": ["i'd like", "could i", "is there", "how much", "can i"]
+    }
+  ]
+}
