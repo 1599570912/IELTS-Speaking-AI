@@ -1,10 +1,18 @@
 # 🎤 IELTS Speaking AI - 智能雅思口语练习应用
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-brightgreen.svg)](https://1599570912.github.io/IELTS-Speaking-AI/ielts-speaking-app-ai.html)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/1599570912/IELTS-Speaking-AI?style=social)](https://github.com/1599570912/IELTS-Speaking-AI/stargazers)
+[![Demo](https://img.shields.io/badge/demo-GitHub%20Pages-brightgreen.svg)](https://1599570912.github.io/IELTS-Speaking-AI/ielts-speaking-app-ai.html)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-> 🤖 AI驱动的雅思口语练习应用 - 实时语音识别、智能评分、专业题库、历史记录管理
+> 🤖 AI-powered IELTS speaking practice — real-time speech recognition, rubric-style scoring, 210+ questions, and local history.  
+> 中文：AI 驱动的雅思口语练习应用 — 实时语音识别、智能评分、专业题库、历史记录管理。
+
+**Primary maintainer:** [彭小川 / Peng Xiaochuan](https://github.com/1599570912) · China University of Petroleum (East China)
+
+### English summary (for reviewers)
+
+Open-source education tool that helps non-native English learners practice IELTS Speaking (Parts 1–3) in the browser. Core stack is HTML/JS + Web Speech / MediaRecorder + local storage (privacy-first). The repo also includes an experimental language-learning prototype, content pipeline, and optional OpenAI roleplay provider scripts under `scripts/` and `docs/design/`.
 
 ## ✨ 特色功能
 
